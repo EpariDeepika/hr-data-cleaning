@@ -1,0 +1,1051 @@
+EmployeeID,Name,Age,Gender,Department,JobTitle,City,Education,JoinDate,ExitDate,MonthlySalary,PerformanceRating,TrainingHours,LeavesTaken,JobSatisfaction,Attrition
+E1196,Amit Rao,39.0,Male,Operations ,Ops Associate,Pune,Bachelors,04-15-2014,,48302,3.0,41.0,3,1.0,No
+E1693,Suresh Gupta,,Female,Operations,Ops Manager,Hyderabad,Diploma,29/12/2017,,66670,3.0,20.0,16,3.0,No
+E1389,Sanjay Mehta,58.0,FEMALE,Sales,Sales Manager,Chennai,PhD,01-25-2016,,44506,2.0,54.0,26,4.0,No
+E1107,Neha Verma,29.0,Female,Engineering,Tech Lead,Pune,Diploma,03/11/2017,10-Nov-2018,40758,3.0,47.0,21,3.0,Yes
+E1733,Isha Iyer,56.0,male,IT Support,IT Admin,Kolkata,Diploma,11-Feb-2020,,101235,5.0,2.0,8,1.0,No
+E1137,Rohan Chopra,51.0,Female, Operations,Ops Manager,,PhD,29/11/2012,,85488,3.0,43.0,24,2.0,No
+E1123,Karan Mehta,21.0,Female,Finance,Finance Analyst,Chennai,PhD,2018-01-28,,26270,4.0,6.0,25,4.0,No
+E1232,Anjali Chopra,49.0,Female,Marketing,Brand Manager,Chennai,Masters,2015-12-13,,64055,4.0,78.0,16,1.0,No
+E1558,Meera Chopra,46.0,Male,Marketing,Marketing Executive,Kolkata,PhD,08-25-2017,,76097,1.0,52.0,16,4.0,No
+E1435,Kavya Iyer,49.0,Female,Marketing,Marketing Executive,Hyderabad,MBA,2022-06-02,,39509,,41.0,24,5.0,No
+E1270,Ritu Reddy,41.0,Male, Marketing,Brand Manager,Pune,PhD,17-Mar-2017,,57952,4.0,14.0,5,2.0,No
+E1915,Rohan Mehta,28.0, Male,Finance,Finance Analyst,Delhi,Masters,2017-10-08,,58235,3.0,39.0,4,5.0,No
+E1120,Anjali Singh,53.0,female,Engineering,Tech Lead,Hyderabad,MBA,10/07/2017,,,4.0,31.0,1,3.0,No
+E1761,Rahul Bose,49.0,Female ,IT Support,Support Engineer,Pune,MBA,05-13-2012,30/07/2015,67505,4.0,39.0,13,2.0,Yes
+E1072,Rahul Rao,46.0,Female ,IT SUPPORT,Support Engineer,Bengaluru,PhD,10/01/2018,,76559,3.0,61.0,18,1.0,No
+E1014,Suresh Gupta,38.0,female,Marketing,Brand Manager,Delhi,Masters,05-30-2013,,,3.0,53.0,2,4.0,No
+E1871,Amit Reddy,42.0,M,Operations,Ops Associate,Bengaluru,Bachelors,13/02/2015,,60250,3.0,77.0,2,2.0,No
+E1004,Aarav Rao,38.0,Male,Marketing,Brand Manager,Bengaluru,MBA,20-Sep-2018,,42814,3.0,71.0,1,5.0,No
+E1557,Ritu Bose,47.0,Male, Sales,Sales Executive,Chennai,Masters,05-13-2018,,53857,1.0,48.0,21,1.0,No
+E1575,Anjali Mehta,46.0,Female,Operations,Ops Associate,Kolkata,MBA,23/01/2012,,43334,5.0,14.0,12,2.0,No
+E1918,Anjali Rao,48.0,Female, IT Support,IT Admin,Chennai,Bachelors,10-Jul-2021,,66106,3.0,5.0,24,5.0,No
+E1348,Sanjay Bose,29.0,male,Sales,Sales Manager,Delhi,Diploma,02-28-2014,,57083,5.0,64.0,23,1.0,No
+E1486,Pooja Chopra,40.0,Female,HR,HR Executive,Mumbai,,18-Oct-2022,,50631,3.0,10.0,26,3.0,No
+E1382,Anjali Singh,43.0,Female,IT Support,Support Engineer,Hyderabad,Bachelors,12-20-2023,,57736,5.0,13.0,27,4.0,No
+E1135,Arjun Verma,34.0,Female,Engineering,Software Engineer,Chennai,Masters,06/11/2019,,26964,1.0,40.0,23,5.0,No
+E1985,Sanjay Verma,37.0,Male,Marketing,Brand Manager,Chennai,PhD,2012-05-13,,32046,,79.0,15,2.0,No
+E1051,Sneha Singh,25.0,Female,Operations,Ops Associate,Delhi,Masters,11-May-2022,,61809,3.0,0.0,28,1.0,No
+E1442,Pooja Verma,21.0,Male,IT Support,Support Engineer,Hyderabad,PhD,2013-10-14,,63967,3.0,68.0,12,4.0,No
+E1359,Pooja Reddy,56.0,Female,Sales,Sales Executive,Mumbai,Masters,22-Oct-2021,28-Feb-2023,52323,3.0,48.0,8,1.0,Yes
+E1080,Sanjay Das,25.0,Male,Marketing,Marketing Executive,Chennai,PhD,22/06/2013,2017-10-30,89518,4.0,58.0,12,5.0,Yes
+E1842,Divya Chopra,56.0,FEMALE,Marketing,Marketing Executive,Bangalore,Masters,11/06/2018,,74444,3.0,22.0,29,2.0,No
+E1303,Meera Patel,57.0,Female ,Sales,Sales Manager,Hyderabad,Diploma,31/10/2015,,34162,2.0,22.0,1,1.0,No
+E1867,Neha Khan,38.0,Female,Operations,Ops Manager,Delhi,Bachelors,07/06/2022,,28102,2.0,51.0,21,2.0,No
+E1749,Isha Chopra,42.0,Female ,Sales,Sales Executive,Hyderabad,Bachelors,2022/01/05,,59834,1.0,12.0,29,4.0,No
+E1300,Amit Reddy,,Male,IT Support,IT Admin,Chennai,MBA,11-Jan-2020,,55723,,69.0,4,3.0,No
+E1497,Isha Das,55.0,FEMALE,IT Support,Support Engineer,Hyderabad,Masters,02-25-2013,2015-12-27,58196 INR,2.0,22.0,8,1.0,Yes
+E1614,Amit Bose,23.0,Female,Sales,Sales Manager,Hyderabad,MBA,07-Feb-2021,,49159,4.0,37.0,15,4.0,No
+E1327,Rohan Iyer,57.0,male,MARKETING,Brand Manager,Delhi,MBA,2021/08/02,2025-05-06,42924,3.0,76.0,18,,Yes
+E1973,Rahul Das,45.0,female,IT Support,IT Admin,Delhi,Diploma,2022-08-26,,69496,,22.0,22,2.0,No
+E1613,Neha Khan,47.0,Female,HR,HR Manager,Kolkata,MBA,25-Apr-2020,,77439,5.0,77.0,29,5.0,No
+E1422,Suresh Verma,27.0,Male,IT Support,IT Admin,,Bachelors,23/07/2020,02/02/2022,48368,3.0,,4,3.0,Yes
+E1245,Neha Verma,,Male,Engineering,Tech Lead,Delhi,PhD,2014-03-04,,48078,3.0,33.0,8,4.0,No
+E1746,Meera Gupta,38.0,Male,Finance,Accountant,Delhi,Bachelors,2015-12-21,,18000,3.0,0.0,22,1.0,No
+E1664,Rahul Patel,29.0,Male,Sales,Sales Manager,Chennai,Masters,04-29-2015,,72814,3.0,47.0,4,5.0,No
+E1461,Meera Singh,50.0,Female,Finance,Finance Analyst,Bengaluru,,2013-05-02,,54768,1.0,19.0,10,2.0,No
+E1388,Arjun Das,31.0,Male,Sales,Sales Manager,Mumbai,PhD,2021-08-17,,52227,3.0,63.0,25,4.0,No
+E1428,Vikram Khan,49.0,Male,HR,HR Executive,Hyderabad,MBA,2012/12/03,2016-11-04,21569,3.0,57.0,15,3.0,Yes
+E1121,Ritu Sharma,39.0,Female,Operations,Ops Associate,Bengaluru,,28/11/2017,,,2.0,19.0,27,5.0,No
+E1243,,45.0, Male,ENGINEERING,Tech Lead,Hyderabad,MBA,31-Jan-2024,,Rs. 56975,4.0,5.0,7,2.0,No
+E1912,Neha Iyer,47.0,Female,Operations,Ops Manager,Pune,Masters,05-May-2014,,"47,144",3.0,4.0,22,4.0,No
+E1669,Suresh Patel,32.0,Male,Engineering,Tech Lead,Kolkata,PhD,2020-02-14,,62373,3.0,62.0,27,2.0,No
+E1382,Anjali Singh,43.0,Female,IT Support,Support Engineer,Hyderabad,Bachelors,12-20-2023,,57736,5.0,13.0,27,4.0,No
+E1598,Rohan Verma,24.0,Male,Operations,Ops Associate,Kolkata,MBA,2013-05-02,,58733,4.0,,26,3.0,No
+E1378,Sneha Joshi,,Male,HR,HR Executive,Pune,Masters,29-Nov-2022,,68204,4.0,17.0,23,2.0,No
+E1767,Sneha Patel,27.0,FEMALE,Marketing,Marketing Executive,Chennai,Bachelors,01-17-2012,,98817,4.0,48.0,6,4.0,No
+E1395,Rohan Nair,53.0,Male,Finance,Accountant,Delhi,Diploma,02-Dec-2014,,50972,4.0,66.0,28,3.0,No
+E1567,Karan Iyer,52.0,Male,HR,HR Manager,Delhi,PhD,08/05/2023,,18299,4.0,6.0,8,1.0,No
+E1587,Priya Patel,0.0,Female, Operations,Ops Associate,Kolkata,Diploma,31/12/2020,,40863,3.0,40.0,26,2.0,No
+E1754,Nikhil Sharma,35.0,Female ,Finance,Accountant,Mumbai,MBA,2017-01-16,,54795,4.0,44.0,12,5.0,No
+E1366,Ritu Sharma,22.0,FEMALE,Marketing,Marketing Executive,Hyderabad,MBA,02-17-2024,,18000,2.0,65.0,29,2.0,No
+E1015,Priya Chopra,45.0,Male,Marketing,Marketing Executive,Chennai,Masters,2019-01-29,,71724,3.0,63.0,9,,No
+E1219,Sneha Reddy,45.0,Male, Operations,Ops Associate,Bengaluru,PhD,14-Sep-2021,,64462,5.0,51.0,9,3.0,No
+E1040,Suresh Mehta,50.0,female,Finance,Finance Analyst,Delhi,MBA,13/02/2013,,63199,4.0,9.0,15,3.0,No
+E1830,Neha Das,42.0,Male,Finance,Accountant,Hyderabad,PhD,2016-07-12,,50518,3.0,64.0,28,4.0,No
+E1439,Pooja Khan,,male,Engineering,Senior Engineer,Bengaluru,Diploma,12/06/2015,,93931,3.0,2.0,99,4.0,No
+E1739,Meera Chopra,55.0,M,IT Support,IT Admin,Mumbai,Diploma,12/08/2012,,46522,3.0,29.0,7,5.0,No
+E1371,Anjali Joshi,39.0,Male,Operations,Ops Manager,Kolkata,MBA,14-Feb-2020,,"83,827",2.0,47.0,12,4.0,No
+E1242,Priya Patel,27.0,Male,Operations,Ops Associate,Kolkata,MBA,2023-08-27,,86380 INR,4.0,70.0,27,2.0,No
+E1472,Meera Joshi,37.0,Female,IT SUPPORT,Support Engineer,Chennai,Diploma,08-21-2012,,61353,3.0,3.0,4,4.0,No
+E1076,Suresh Khan,38.0,Male,Finance,Finance Analyst,Hyderabad,,04-25-2019,,46021,5.0,,2,2.0,No
+E1446,Amit Bose,26.0,FEMALE,Sales,Sales Manager,Bengaluru,PhD,2018-08-09,,31904,5.0,15.0,0,1.0,No
+E1595,Nikhil Verma,43.0,Male,Operations,Ops Associate,Kolkata,Diploma,23/02/2013,,24531,4.0,42.0,5,,No
+E1449,Sneha Verma,22.0,male,Finance,Finance Analyst,Kolkata,Diploma,18/03/2018,,71637,5.0,7.0,21,3.0,No
+E1884,Pooja Nair,36.0,Female, IT Support,Support Engineer,Mumbai,MBA,12/01/2022,,52849,3.0,4.0,4,5.0,No
+E1618,Ritu Nair,50.0,male,Engineering,Senior Engineer,Hyderabad,Masters,09/01/2015,,70021,3.0,16.0,17,1.0,No
+E1810,Neha Singh,43.0,Female,HR ,HR Manager,Delhi,Diploma,2017/07/09,,88461,2.0,58.0,29,2.0,No
+E1596,Rohan Iyer,35.0,MALE ,Marketing,Brand Manager,Kolkata,Bachelors,03/06/2021,03-Mar-2026,46197,3.0,61.0,5,4.0,Yes
+E1172,Ritu Khan,33.0,Female ,Marketing,Brand Manager,Pune,Diploma,30-Oct-2013,,72792,4.0,23.0,6,3.0,No
+E1906,Meera Sharma,56.0,Female,HR,HR Executive,Delhi,Diploma,15/05/2020,,80523,2.0,70.0,20,2.0,No
+E1299,Neha Sharma,36.0,Female,Finance,Finance Analyst,Delhi,PhD,06-13-2014,,,5.0,19.0,2,3.0,No
+E1342,Sanjay Nair,36.0,Male,HR,HR Executive,Bangalore,Bachelors,22/01/2018,,66187,3.0,51.0,25,,No
+E1057,Rahul Sharma,58.0,Male,Sales,Sales Manager,Bengaluru,MBA,01-22-2022,,,3.0,8.0,10,1.0,No
+E1824,Ritu Verma,46.0,Female,IT Support,Support Engineer,Mumbai,PhD,03/08/2021,,57058,1.0,33.0,8,2.0,No
+E1971,Aarav Rao,35.0,Male,HR,HR Executive,Pune,Masters,2013-05-19,18/01/2017,95430,4.0,42.0,12,5.0,Yes
+E1102,Anjali Reddy,37.0,M,Engineering,Tech Lead,Pune,Masters,18-Sep-2015,,Rs. 81344,4.0,46.0,13,5.0,No
+E1344,Aarav Khan,25.0,Male,Finance,Accountant,Hyderabad,PhD,03-24-2020,2010-01-01,76798,3.0,71.0,22,2.0,Yes
+E1828,Isha Das,37.0,Male,Engineering,Tech Lead,Mumbai,PhD,03-17-2024,,45284,4.0,64.0,25,4.0,No
+E1922,Priya Singh,26.0,Female,Engg,Software Engineer,Chennai,Diploma,2013/11/05,,67223,4.0,14.0,20,1.0,No
+E1925,Kavya Reddy,,Male,ENGINEERING,Software Engineer,Bangalore,MBA,04-22-2018,,81230,4.0,33.0,0,4.0,No
+E1772,Meera Nair,40.0,Male,Sales,Sales Executive,Delhi,Masters,07-28-2023,,72214,4.0,34.0,15,3.0,No
+E1771,Meera Patel,31.0,Female,engineering,Tech Lead,Chennai,MBA,20/12/2019,2023/02/08,53935,,27.0,1,4.0,Yes
+E1320,Amit Iyer,56.0,Female,Engineering,Software Engineer,Chennai,Diploma,22-Nov-2020,,54581,2.0,13.0,24,1.0,No
+E1855,Rahul Sharma,52.0,Male,Engineering,Tech Lead,Delhi,Diploma,04-15-2014,,32923,2.0,15.0,6,5.0,No
+E1355,Pooja Nair,37.0,Female,HR,HR Manager,Mumbai,Masters,2018-12-14,05-May-2021,31800,4.0,38.0,22,4.0,Yes
+E1276,Suresh Reddy,,F,Marketing,Marketing Executive,Bengaluru,MBA,2019-02-08,,49008,,64.0,9,3.0,No
+E1064,Meera Rao,41.0,Male,Operations,Ops Associate,Bengaluru,Diploma,29/05/2023,,37751,4.0,8.0,1,3.0,No
+E1962,Aarav Patel,50.0,Female,Engineering,Senior Engineer,Kolkata,PhD,2016/08/01,,36162,4.0,46.0,11,2.0,No
+E1736,Aarav Rao,36.0,Female,Sales,Sales Executive,Mumbai,Bachelors,14/09/2013,,77263,1.0,55.0,7,4.0,No
+E1842,Divya Chopra,56.0,FEMALE,Marketing,Marketing Executive,Bangalore,Masters,11/06/2018,,74444,3.0,22.0,29,2.0,No
+E1945,Isha Das,41.0,Male,Sales,Sales Manager,Hyderabad,Masters,24-Sep-2023,,25251 INR,4.0,25.0,21,2.0,No
+E1594,Nikhil Rao,44.0,Female,IT Support,IT Admin,Mumbai,MBA,09-May-2015,,"₹55,207",3.0,36.0,7,4.0,No
+E1847,Ritu Das,35.0,FEMALE,Engineering,Software Engineer,Mumbai,Diploma,04-16-2013,,51523,4.0,36.0,26,3.0,No
+E1519,Vikram Khan,59.0,male,Finance,Finance Analyst,Bangalore,MBA,08-Mar-2014,,76690,4.0,8.0,2,5.0,No
+E1503,Meera Chopra,28.0,MALE ,Engineering,Software Engineer,Delhi,MBA,2012-01-14,,"69,552",,21.0,5,1.0,No
+E1229,Nikhil Singh,26.0,Male,Operations,Ops Associate,Hyderabad,PhD,2014-02-13,,54522,2.0,,8,2.0,No
+E1369,Sanjay Mehta,41.0,Female,Marketing,Marketing Executive,Kolkata,MBA,2015/02/12,,28656 INR,,36.0,28,1.0,No
+E1162,Sneha Chopra,32.0,Female,ENGINEERING,Software Engineer,Chennai,,2012/01/08,,39298,1.0,8.0,3,3.0,No
+E1742,Priya Singh,23.0,M,HR,HR Manager,Pune,Masters,2020-10-25,,93751,4.0,39.0,10,2.0,No
+E1079,Sanjay Khan,52.0,Male,HR,HR Manager,Delhi,Diploma,2023-05-03,,92324 INR,3.0,11.0,27,5.0,No
+E1602,Pooja Das,29.0,Male,HR,HR Manager,Kolkata,PhD,06/11/2021,,74130,4.0,70.0,18,2.0,No
+E1387,Anjali Nair,48.0,Male,Marketing ,Marketing Executive,Hyderabad,MBA,06-Jul-2017,,,2.0,27.0,12,4.0,No
+E1908,Vikram Sharma,57.0,Male,Engineering ,Senior Engineer,Delhi,Bachelors,09-Nov-2012,,71039,4.0,39.0,29,3.0,No
+E1281,Karan Gupta,38.0,Female,Sales,Sales Executive,Chennai,Masters,2015/05/04,,90335,3.0,23.0,19,2.0,No
+E1173,Isha Gupta,45.0,Male,Engineering,Tech Lead,Mumbai,Diploma,2017-02-06,,72738,1.0,25.0,22,2.0,No
+E1921,Nikhil Bose,21.0,Female,Operations,Ops Associate,Mumbai,PhD,2015/11/02,,89090,4.0,21.0,10,2.0,No
+E1711,Rahul Das,37.0,M,Engineering,Senior Engineer,Kolkata,Masters,2014-03-19,2016-12-26,82089,2.0,42.0,19,4.0,Yes
+E1248,Anjali Bose,29.0,Female,IT Support,Support Engineer,Kolkata,,2014/03/11,2016-08-28,70393,3.0,4.0,9,4.0,Yes
+E1788,Arjun Nair,28.0,Female,IT Support,Support Engineer,Pune,,03-May-2014,,80979,3.0,8.0,23,3.0,No
+E1878,Rohan Mehta,34.0,MALE ,Finance,Accountant,Hyderabad,PhD,2015-04-07,,19943,5.0,29.0,5,4.0,No
+E1030,Priya Joshi,43.0,Male,Finance,Accountant,Hyderabad,MBA,2024/03/11,,32466,3.0,23.0,0,1.0,No
+E1110,Anjali Iyer,42.0,Male,Engineering,Tech Lead,Mumbai,Masters,2021-01-28,,71615,,70.0,22,3.0,No
+E1956,Meera Das,56.0,Female,Operations,Ops Manager,Chennai,PhD,13/10/2018,,60204,4.0,60.0,4,3.0,No
+E1426,Rohan Reddy,51.0,female,Operations ,Ops Associate,Mumbai,Masters,2018/10/12,,,4.0,6.0,28,4.0,No
+E1441,Divya Joshi,50.0, Male,HR,HR Manager,Mumbai,PhD,2016/11/08,,60620,3.0,,6,3.0,No
+E1516,Suresh Verma,50.0,Male,IT Support,IT Admin,Pune,Diploma,2015/10/06,,18000,6.0,20.0,24,5.0,No
+E1177,Divya Rao,31.0,Male,HR,HR Executive,Pune,Diploma,20/03/2024,,58405,5.0,0.0,17,3.0,No
+E1718,Isha Bose,23.0,M,Engineering,Software Engineer,Pune,Masters,14-Dec-2015,,77395,5.0,42.0,16,4.0,No
+E1312,Kavya Singh,24.0,Female,Sales,Sales Manager,Kolkata,PhD,07-17-2019,,69244,3.0,2.0,8,5.0,No
+E1996,Ritu Das,49.0,Female ,Operations,Ops Manager,Pune,Masters,18-Dec-2023,,"68,552",3.0,10.0,29,5.0,No
+E1417,Rohan Iyer,52.0,Female,Sales,Sales Executive,Kolkata,MBA,01-Jul-2014,,47676,3.0,52.0,28,5.0,No
+E1324,Priya Mehta,21.0,Female,IT Support,IT Admin,Pune,Diploma,03-Feb-2024,,53868,3.0,37.0,21,1.0,No
+E1275,Isha Khan,22.0,Female,Sales,Sales Manager,Pune,,06-14-2017,,"70,479",3.0,37.0,28,1.0,No
+E1716,Vikram Reddy,57.0,Male,Operations,Ops Manager,Chennai,PhD,2013-09-02,,41708,,69.0,29,1.0,No
+E1687,Rahul Khan,47.0,M,Sales ,Sales Executive,Delhi,PhD,18-Oct-2012,,78747,2.0,43.0,2,5.0,No
+E1930,Vikram Nair,56.0,FEMALE,Operations,Ops Manager,Hyderabad,Bachelors,2024/04/01,,76438 INR,2.0,48.0,5,1.0,No
+E1591,Isha Mehta,52.0,Female,Engineering,Tech Lead,Kolkata,Bachelors,2023-05-14,,39833,3.0,,5,2.0,No
+E1897,Priya Das,24.0,Male,Sales,Sales Manager,Pune,Bachelors,13-Mar-2018,,40747,4.0,68.0,19,2.0,No
+E1827,Sneha Singh,55.0,Female,HR,HR Manager,Kolkata,Masters,2022-05-10,27-Apr-2023,64569,3.0,45.0,9,2.0,Yes
+E1563,Arjun Singh,,Female,Sales,Sales Executive,,Masters,01-15-2020,,42600,5.0,9.0,14,1.0,No
+E1130,Pooja Khan,,Female,Engineering,Tech Lead,Pune,PhD,24-Dec-2018,,65240,4.0,42.0,19,,No
+E1117,Rohan Iyer,36.0,Male,Marketing,Brand Manager,Pune,Bachelors,11-Apr-2021,,61989,1.0,53.0,6,4.0,No
+E1953,Arjun Iyer,30.0,Male,Engineering,Software Engineer,Delhi,MBA,24/05/2018,,28522,3.0,52.0,18,1.0,No
+E1721,Sanjay Iyer,26.0,Female,Operations,Ops Associate,Pune,MBA,2020-09-19,,33002,4.0,64.0,27,3.0,No
+E1189,Karan Reddy,54.0,M,Marketing,Marketing Executive,Kolkata,MBA,2020-08-13,2025-05-22,53474,3.0,,12,4.0,Yes
+E1373,Suresh Iyer,55.0,Female ,Marketing,Brand Manager,Hyderabad,PhD,30-Nov-2017,,69000,4.0,16.0,10,2.0,No
+E1770,Suresh Das,59.0,Male,Marketing,Marketing Executive,Delhi,Bachelors,2017-11-30,,87249,4.0,79.0,13,5.0,No
+E1103,Priya Mehta,39.0,Female,Engineering,Tech Lead,Delhi,PhD,11/12/2013,19/12/2014,66975,3.0,40.0,3,1.0,Yes
+E1527,Vikram Patel,24.0,M,Finance,Finance Analyst,Hyderabad,Diploma,05/06/2021,20-Jan-2026,52906,4.0,8.0,2,1.0,Yes
+E1024,Nikhil Chopra,48.0,Female,Marketing,Marketing Executive,Pune,Masters,05-Aug-2021,03-16-2023,41327,3.0,6.0,2,3.0,Yes
+E1848,Sneha Das,,Female,Finance,Accountant,Delhi,Diploma,2018-09-27,,53993,3.0,65.0,24,5.0,No
+E1798,Vikram Das,17.0,Female,Marketing,Brand Manager,Hyderabad,Masters,20-Dec-2015,,68962,2.0,,1,4.0,No
+E1834,Isha Rao,44.0,F,HR,HR Manager,Hyderabad,Bachelors,2012-11-13,,57103,4.0,51.0,21,3.0,No
+E1423,Sanjay Mehta,27.0,Female,HR,HR Manager,Hyderabad,PhD,2013/01/09,,38485,5.0,34.0,6,4.0,No
+E1202,Rohan Das,38.0,Female,HR,HR Manager,Pune,Diploma,2015-02-13,,80986,3.0,12.0,15,4.0,No
+E1818,Amit Rao,46.0,female,Engineering,Tech Lead,Mumbai,MBA,2019/10/08,,38996,4.0,75.0,19,5.0,No
+E1425,Karan Rao,50.0,Male,HR,HR Manager,Hyderabad,Diploma,2022/10/03,,50603,5.0,18.0,29,1.0,No
+E1418,Nikhil Iyer,,Female,Sales,Sales Manager,,Bachelors,25/09/2022,,74596,3.0,61.0,10,,No
+E1816,Arjun Bose,39.0,Male,IT Support ,Support Engineer,Pune,MBA,2013/11/11,11/04/2019,99470,3.0,26.0,24,,Yes
+E1364,Sanjay Singh,45.0,Female,Finance,Finance Analyst,Pune,Masters,2013-03-21,,62918,2.0,9.0,23,1.0,No
+E1913,Suresh Bose,34.0,M,Marketing,Brand Manager,Mumbai,Bachelors,2014/12/10,,82538,2.0,44.0,17,1.0,No
+E1483,Aarav Gupta,49.0,Male,Marketing,Brand Manager,Delhi,Bachelors,29/07/2017,,35667,4.0,33.0,25,2.0,No
+E1811,Divya Rao,49.0,Male,Engg,Software Engineer,Mumbai,,21-Feb-2015,14-Nov-2017,65133 INR,3.0,51.0,6,3.0,Yes
+E1987,Sanjay Nair,39.0,Female,Finance,Accountant,Kolkata,PhD,2012-11-13,,60386,4.0,54.0,10,2.0,No
+E1490,Priya Patel,58.0,Male,IT Support,Support Engineer,Chennai,MBA,2015-04-10,,54113,5.0,72.0,23,2.0,No
+E1352,Meera Iyer,47.0,Female,IT Support,IT Admin,Hyderabad,Masters,08-16-2014,,80575,5.0,0.0,26,1.0,No
+E1743,Sanjay Nair,36.0,Male,Sales,Sales Executive,Hyderabad,MBA,13/02/2020,2010-01-01,63551 INR,3.0,54.0,2,5.0,Yes
+E1652,Nikhil Reddy,44.0,MALE ,Finance,Accountant,Kolkata,Diploma,20-Mar-2022,2025-10-22,18000,4.0,5.0,2,2.0,Yes
+E1923,Karan Patel,42.0,F,Operations,Ops Associate,Pune,Bachelors,2022-05-20,10-15-2022,33441,,37.0,17,5.0,Yes
+E1548,Amit Gupta,52.0,Male,Engineering,Software Engineer,Kolkata,Bachelors,2018/12/09,,60322,5.0,29.0,13,1.0,No
+E1917,Suresh Khan,30.0,MALE ,Operations,Ops Manager,,Masters,18/01/2017,,38944,1.0,37.0,21,2.0,No
+E1775,Neha Gupta,28.0,Female,IT Support,Support Engineer,Pune,PhD,12/10/2015,,55254,3.0,60.0,26,3.0,No
+E1703,Aarav Iyer,46.0,male,Sales,Sales Executive,Mumbai,PhD,20/12/2015,,,5.0,71.0,23,2.0,No
+E1538,Priya Gupta,41.0,Female,Operations,Ops Associate,Pune,Bachelors,22-Jul-2016,,Rs. 90997,2.0,62.0,4,,No
+E1836,Sanjay Das,36.0,Female,Finance,Accountant,Delhi,MBA,04/06/2022,,83394,3.0,30.0,24,1.0,No
+E1386,Vikram Mehta,55.0,Female,Sales,Sales Manager,Pune,Masters,2017-01-15,,59383,3.0,75.0,21,3.0,No
+E1877,Sanjay Das,57.0,MALE ,Operations ,Ops Manager,Hyderabad,PhD,13/04/2020,,107677,3.0,52.0,7,2.0,No
+E1284,Rahul Mehta,50.0,Female,Sales,Sales Executive,Bengaluru,MBA,2018/12/07,,57690,4.0,60.0,29,5.0,No
+E1172,Ritu Khan,33.0,Female ,Marketing,Brand Manager,Pune,Diploma,30-Oct-2013,,72792,4.0,23.0,6,3.0,No
+E1045,SNEHA KHAN,40.0,Male,Sales,Sales Manager,Bangalore,Diploma,2023-12-22,,56731,1.0,40.0,5,2.0,No
+E1846,Aarav Das,37.0,Female,Sales,Sales Executive,Chennai,Diploma,15/05/2014,,53902,4.0,11.0,7,3.0,No
+E1217,,38.0,Female,Finance,Finance Analyst,Delhi,Masters,17-Jul-2018,,57805,,44.0,29,2.0,No
+E1784,Nikhil Khan,33.0,Female,Operations,Ops Associate,Hyderabad,Diploma,04/12/2016,,29192,4.0,73.0,18,3.0,No
+E1194,Arjun Chopra,22.0,Female ,IT Support,Support Engineer,Hyderabad,Bachelors,2020/06/07,,73331,7.0,27.0,5,1.0,No
+E1104,Suresh Reddy,26.0,Female,HR,HR Manager,Hyderabad,MBA,2023-12-29,,63203,3.0,49.0,12,4.0,No
+E1191,Nikhil Mehta,45.0,Female,MARKETING,Marketing Executive,Hyderabad,Bachelors,08-Dec-2022,,67309,4.0,31.0,17,3.0,No
+E1178,Sneha Gupta,25.0,Female,MARKETING,Brand Manager,Kolkata,Bachelors,2016/10/12,,64975,4.0,33.0,16,1.0,No
+E1846,Aarav Das,37.0,Female,Sales,Sales Executive,Chennai,Diploma,15/05/2014,,53902,4.0,11.0,7,3.0,No
+E1302,Sneha Joshi,,Female,operations,Ops Manager,Pune,Masters,2012-06-30,,78318,5.0,56.0,11,,No
+E1907,Divya Patel,56.0,F,Finance,Accountant,Chennai,MBA,2017-12-19,09/10/2020,75092,2.0,73.0,4,1.0,Yes
+E1648,Sanjay Rao,50.0,Female,HR,HR Executive,Delhi,PhD,05-Jun-2015,,91518 INR,2.0,,22,2.0,No
+E1961,Pooja Reddy,22.0,Female,IT Support,Support Engineer,Pune,Diploma,2015-07-13,,80901,,64.0,24,1.0,No
+E1507,Karan Bose,33.0,Male,MARKETING,Marketing Executive,Delhi,Bachelors,29/11/2013,2016-02-16,65539,3.0,66.0,2,4.0,Yes
+E1375,Rohan Verma,48.0,Male,Engineering,Senior Engineer,Bangalore,MBA,04-23-2023,,"49,243",3.0,37.0,1,3.0,No
+E1574,Karan Das,31.0,Female,OPERATIONS,Ops Manager,Chennai,Masters,08-19-2022,,"61,654",4.0,23.0,27,4.0,No
+E1707,Arjun Iyer,43.0,Male,Finance,Accountant,Hyderabad,,17-May-2015,,73801,2.0,12.0,20,2.0,No
+E1995,Meera Rao,23.0,Male,Engineering,Tech Lead,Chennai,PhD,03-31-2023,,61181,,51.0,26,3.0,No
+E1999,Amit Gupta,55.0,Male,HR,HR Manager,Bengaluru,MBA,07-24-2022,,75938,5.0,17.0,4,5.0,No
+E1038,Nikhil Verma,32.0,Male,SALES,Sales Executive,Pune,Bachelors,28-Sep-2023,,56867,3.0,79.0,28,1.0,No
+E1451,Pooja Reddy,,Male,Marketing,Marketing Executive,Hyderabad,PhD,10-Jul-2017,2018/06/11,18000,3.0,26.0,15,5.0,Yes
+E1268,Meera Reddy,39.0,Male,finance,Accountant,Hyderabad,Masters,2023-07-11,,"₹98,675",3.0,4.0,13,1.0,No
+E1225,Isha Mehta,56.0,Female ,Marketing,Marketing Executive,Kolkata,MBA,06/12/2020,,76475,4.0,32.0,10,4.0,No
+E1823,Isha Bose,26.0,Female,Finance,Finance Analyst,Bengaluru,MBA,04-14-2012,2016-11-07,"71,938",4.0,43.0,19,3.0,Yes
+E1037,Amit Sharma,35.0,male,OPERATIONS,Ops Manager,Pune,Diploma,2018-09-26,,43572,4.0,77.0,9,2.0,No
+E1697,Neha Rao,51.0,Male,IT Support,IT Admin,Delhi,PhD,16/12/2023,,,2.0,68.0,22,2.0,No
+E1099,Arjun Reddy,22.0,Female,Engineering,Senior Engineer,,Bachelors,2012-01-20,,57378,4.0,32.0,5,2.0,No
+E1534,Pooja Patel,41.0,Male,Finance,Accountant,Bengaluru,MBA,31/08/2023,,42681,2.0,8.0,8,5.0,No
+E1363,Isha Patel,23.0,F,Finance,Finance Analyst,Pune,Masters,14/06/2022,,67501,4.0,18.0,16,2.0,No
+E1579,Karan Rao,44.0,Male,Operations,Ops Manager,Kolkata,PhD,11-Jan-2023,,33382,3.0,5.0,9,4.0,No
+E1036,Vikram Iyer,44.0,Female,Operations,Ops Associate,Mumbai,Diploma,29-Apr-2013,,36301 INR,1.0,73.0,4,3.0,No
+E1505,Kavya Khan,36.0,Female,Sales ,Sales Manager,Kolkata,Bachelors,29/04/2012,,78167,3.0,31.0,29,2.0,No
+E1745,Rohan Gupta,59.0,Female,Marketing,Marketing Executive,,Masters,2023/02/08,,"₹47,570",3.0,79.0,9,3.0,No
+E1293,Priya Chopra,59.0,Female,IT Support,IT Admin,Delhi,MBA,14-Dec-2018,07-14-2022,40071,,74.0,11,1.0,Yes
+E1321,Rahul Sharma,40.0,Male,Sales,Sales Manager,Pune,PhD,03-Apr-2019,,64738,3.0,74.0,13,2.0,No
+E1653,Neha Das,130.0,Male,Marketing,Marketing Executive,Bangalore,,16-Jul-2021,,92853,2.0,47.0,22,4.0,No
+E1624,Nikhil Joshi,38.0,Female,Operations,Ops Manager,Pune,Diploma,2022-12-21,,65566,3.0,73.0,3,5.0,No
+E1706,Rahul Chopra,47.0,Female ,Finance,Accountant,Mumbai,Masters,2018-01-09,,40258,2.0,2.0,24,2.0,No
+E1409,,45.0,Male,Operations ,Ops Associate,Mumbai,Masters,12-14-2015,,71573,3.0,43.0,17,4.0,No
+E1169,Neha Das,40.0,male,HR,HR Manager,Hyderabad,Bachelors,2022-06-19,,78616,4.0,0.0,13,1.0,No
+E1806,Nikhil Reddy,54.0,Female,Operations,Ops Associate,Delhi,Diploma,2021-04-17,2026/03/09,84538,4.0,32.0,24,5.0,Yes
+E1851,Arjun Mehta,31.0,female,IT Support,IT Admin,Hyderabad,MBA,2014-02-26,17-Mar-2016,44504,3.0,73.0,7,3.0,Yes
+E1105,Rahul Chopra,36.0,Female,Sales,Sales Executive,Kolkata,,12-Jul-2019,,"66,278",3.0,50.0,25,,No
+E1944,Ritu Chopra,46.0,female,Sales,Sales Executive,Pune,PhD,03/11/2012,09-20-2016,51331,4.0,19.0,20,5.0,Yes
+E1211,Kavya Mehta,35.0,Female,HR,HR Executive,Bengaluru,MBA,06/01/2014,,36982,3.0,44.0,26,1.0,No
+E1679,Karan Chopra,49.0,F, Operations,Ops Manager,Kolkata,Bachelors,2019-09-10,07-16-2023,51166,5.0,,16,1.0,Yes
+E1457,Anjali Reddy,50.0,Female,Sales,Sales Manager,Delhi,Bachelors,2020-05-11,,61075,4.0,72.0,28,2.0,No
+E1814,Nikhil Joshi,40.0,Male,IT Support,Support Engineer,,Bachelors,03/03/2021,,28360,4.0,50.0,13,2.0,No
+E1143,Aarav Bose,30.0,Female,Finance,Finance Analyst,Chennai,Diploma,2015-02-19,,Rs. 18000,3.0,62.0,25,5.0,No
+E1997,Rahul Nair,,female,Marketing,Brand Manager,Kolkata,MBA,2017-05-09,2018-09-21,40603,,36.0,18,2.0,Yes
+E1463,Suresh Iyer,33.0,Male,Marketing ,Marketing Executive,Delhi,Masters,15-Jan-2016,,67741,3.0,7.0,8,4.0,No
+E1394,Sneha Khan,24.0,Male,Sales,Sales Manager,Kolkata,Bachelors,12-May-2017,,76842,3.0,66.0,22,4.0,No
+E1550,Amit Patel,45.0,Male,Operations,Ops Manager,Hyderabad,PhD,22/08/2019,09/02/2023,75242,1.0,2.0,28,5.0,Yes
+E1508,Divya Khan,53.0,Male,Finance,Finance Analyst,Bengaluru,PhD,2014-08-05,2019-05-19,"79,420",,29.0,9,,Yes
+E1874,Kavya Iyer,56.0,M,HR,HR Manager,Chennai,MBA,30/11/2017,18-Jul-2021,61362,3.0,61.0,19,2.0,Yes
+E1131,Ritu Nair,45.0,Female,IT Support,IT Admin,Pune,Diploma,2024/02/05,,84958,4.0,52.0,27,3.0,No
+E1434,Divya Gupta,39.0,Male,Sales ,Sales Executive,Kolkata,Bachelors,11-16-2012,2015-04-17,"61,128",3.0,40.0,10,1.0,Yes
+E1845,Ritu Chopra,45.0,Female,Finance,Finance Analyst,Bengaluru,Masters,14/09/2023,,43364,3.0,69.0,4,3.0,No
+E1728,Karan Mehta,32.0,Male,IT Support,Support Engineer,Chennai,Masters,07-Feb-2018,,52005,3.0,28.0,16,4.0,No
+E1543,,52.0,Female,Finance,Accountant,Bengaluru,PhD,03-14-2021,,112072,1.0,50.0,20,4.0,No
+E1287,Rohan Singh,42.0,Female,Engineering,Tech Lead,Bengaluru,PhD,2020-05-19,2025-05-27,55639,4.0,12.0,25,2.0,Yes
+E1326,Karan Sharma,28.0,F,HR,HR Manager,Chennai,Diploma,10-Nov-2019,,61814,3.0,68.0,13,4.0,No
+E1420,Nikhil Bose,38.0,Male,operations,Ops Manager,Bengaluru,Masters,2016-01-04,,65334,4.0,50.0,23,3.0,No
+E1399,Sneha Patel,41.0,female,IT Support,Support Engineer,Bengaluru,Masters,2023-11-08,,66031,3.0,,4,1.0,No
+E1208,Isha Chopra,,M,engineering,Senior Engineer,Mumbai,Diploma,2013-12-26,,62384,4.0,75.0,9,3.0,No
+E1790,Ritu Reddy,41.0,Male,Marketing,Marketing Executive,Delhi,Masters,29-Nov-2021,17-Oct-2024,55769,1.0,9.0,24,4.0,Yes
+E1138,Isha Verma,38.0,Male,it support,IT Admin,Delhi,Bachelors,24/05/2023,,68961,3.0,65.0,28,1.0,No
+E1335,,25.0,Male,Operations,Ops Manager,Delhi,Masters,19/03/2021,,36370,4.0,65.0,8,2.0,No
+E1011,Ritu Iyer,36.0,female,Finance,Accountant,Delhi,Bachelors,05-15-2022,,64373,4.0,50.0,4,5.0,No
+E1815,Nikhil Verma,39.0,Male,Finance,Finance Analyst,Mumbai,Diploma,27/03/2016,,69757,5.0,20.0,7,1.0,No
+E1665,Rahul Iyer,35.0,Male, Sales,Sales Executive,Kolkata,Masters,08-Dec-2015,,50292,3.0,52.0,5,1.0,No
+E1264,Vikram Verma,25.0,M, Engineering,Senior Engineer,Hyderabad,Diploma,2021/05/03,,44760,3.0,66.0,22,2.0,No
+E1236,Sanjay Khan,53.0,Female,IT SUPPORT,IT Admin,Bengaluru,Masters,23/11/2015,,68750,4.0,79.0,22,,No
+E1938,Anjali Mehta,55.0,Female,finance,Accountant,Mumbai,PhD,25/06/2014,,67944,4.0,44.0,11,5.0,No
+E1949,Isha Verma,29.0,Male,Sales,Sales Executive,Bangalore,PhD,11-Apr-2019,,96882,2.0,13.0,21,5.0,No
+E1013,Arjun Patel,51.0,Female,Finance,Accountant,Delhi,Diploma,2015-06-01,,50592,3.0,2.0,4,2.0,No
+E1403,Rohan Khan,29.0,Female,Engineering,Tech Lead,Chennai,MBA,19/11/2013,,69540,3.0,12.0,22,3.0,No
+E1111,Isha Nair,52.0,FEMALE,HR,HR Executive,Delhi,MBA,2015-04-24,,68606,4.0,30.0,14,1.0,No
+E1537,Vikram Iyer,32.0,Male,HR,HR Executive,Mumbai,MBA,2019-04-15,,72324,4.0,27.0,1,4.0,No
+E1391,Pooja Sharma,59.0,Female,IT Support,Support Engineer,Pune,MBA,20/08/2015,,81983,3.0,45.0,8,4.0,No
+E1722,Amit Verma,54.0,male,Engineering,Tech Lead,Chennai,Bachelors,2013-02-20,,"₹59,105",99.0,5.0,28,3.0,No
+E1122,Sanjay Chopra,30.0,Male,Engineering,Tech Lead,Kolkata,Diploma,2012-07-19,06/02/2016,72749,3.0,79.0,17,4.0,Yes
+E1340,Aarav Mehta,39.0,female,Marketing,Marketing Executive,Mumbai,Bachelors,04-21-2024,,55317,5.0,49.0,15,4.0,No
+E1886,Ritu Patel,42.0,MALE ,Finance,Accountant,Mumbai,Masters,06-Oct-2017,,Rs. 39317,3.0,1.0,18,1.0,No
+E1524,Pooja Gupta,41.0,F,SALES,Sales Manager,Bengaluru,Diploma,2016-01-24,,91399,5.0,74.0,14,3.0,No
+E1121,Ritu Sharma,39.0,Female,Operations,Ops Associate,Bengaluru,,28/11/2017,,,2.0,19.0,27,5.0,No
+E1597,Kavya Joshi,59.0,Male, Sales,Sales Executive,Mumbai,PhD,2018-02-14,,85736,4.0,2.0,15,5.0,No
+E1406,Priya Verma,45.0,Female,Operations,Ops Associate,Mumbai,Masters,2016-03-14,,18000,5.0,25.0,6,2.0,No
+E1498,Suresh Rao,27.0,Male,Sales,Sales Executive,Pune,Bachelors,12-23-2023,,32126,3.0,56.0,18,2.0,No
+E1758,Rohan Patel,58.0,Male,IT Support,IT Admin,Pune,Bachelors,12-Jan-2012,,Rs. 19551,2.0,68.0,17,5.0,No
+E1640,Suresh Verma,25.0,Female,Engineering,Software Engineer,Bangalore,PhD,25/02/2017,,"₹75,047",5.0,25.0,19,5.0,No
+E1485,Suresh Mehta,46.0,Female,HR,HR Executive,Mumbai,MBA,2016-03-05,01-Jul-2019,22750,,71.0,22,3.0,Yes
+E1432,Suresh Patel,39.0,Female,Engineering,Software Engineer,Bengaluru,Bachelors,08/04/2019,09-30-2022,61896,4.0,74.0,19,5.0,Yes
+E1368,Vikram Khan,58.0,Female,Sales,Sales Manager,Mumbai,PhD,11/09/2021,,85457,4.0,73.0,8,,No
+E1963,Anjali Verma,32.0,male,Finance,Accountant,Pune,Masters,2015-10-24,,42900,1.0,22.0,9,1.0,No
+E1005,Amit Verma,31.0,Male,sales,Sales Manager,Mumbai,MBA,13/03/2022,,56302,3.0,50.0,2,5.0,No
+E1152,Amit Rao,59.0,male,IT SUPPORT,IT Admin,Mumbai,Masters,10/07/2018,,75696,4.0,59.0,0,2.0,No
+E1637,Isha Das,56.0,Male,Sales,Sales Executive,Mumbai,PhD,23/07/2014,,61291,4.0,45.0,23,3.0,No
+E1584,Karan Rao,40.0,Male, Marketing,Brand Manager,Hyderabad,Masters,2017-12-26,,40275,3.0,4.0,26,2.0,No
+E1555,Amit Sharma,42.0,M,HR,HR Manager,Pune,Diploma,2016-01-06,2017/10/01,71061,,55.0,7,3.0,Yes
+E1807,Divya Verma,43.0,Male,Operations ,Ops Manager,Kolkata,Bachelors,2023/07/08,,57454,3.0,38.0,20,5.0,No
+E1776,Isha Khan,33.0,male,operations,Ops Associate,Hyderabad,PhD,22-Jun-2015,,64829,4.0,33.0,7,4.0,No
+E1012,Rahul Verma,52.0,M,IT Support,IT Admin,Delhi,PhD,18-Jun-2014,,65782,10.0,0.0,14,4.0,No
+E1552,Priya Chopra,21.0,Male,HR,HR Executive,Hyderabad,Diploma,2015-11-24,2018-10-17,87554,3.0,34.0,4,3.0,Yes
+E1715,Divya Rao,35.0,F,Engineering,Tech Lead,Delhi,Bachelors,11-27-2023,,26769,3.0,60.0,3,,No
+E1993,Sanjay Nair,44.0,F,Finance,Accountant,Mumbai,Masters,10/01/2018,,"₹70,251",4.0,6.0,28,5.0,No
+E1367,Kavya Joshi,40.0,F,IT Support,Support Engineer,Chennai,MBA,2015-10-21,,57616,3.0,68.0,11,5.0,No
+E1023,Rohan Rao,56.0,Male,HR,HR Executive,Chennai,PhD,06/07/2016,,41890,3.0,61.0,120,2.0,No
+E1593,Sneha Gupta,21.0,female,Finance,Finance Analyst,Mumbai,Diploma,01-27-2023,,46885,3.0,2.0,10,3.0,No
+E1436,Suresh Singh,46.0,MALE ,Engineering,Tech Lead,Chennai,Bachelors,2015-02-05,,48278,4.0,55.0,14,2.0,No
+E1205,Priya Iyer,36.0,FEMALE,Marketing,Brand Manager,Pune,Diploma,27-Mar-2013,,38475,2.0,21.0,19,3.0,No
+E1124,Rahul Mehta,36.0,Male,IT Support,IT Admin,Hyderabad,PhD,07-Nov-2018,,56816,2.0,53.0,21,2.0,Yes
+E1141,Anjali Patel,45.0,Male,marketing,Marketing Executive,Pune,PhD,2013/04/03,,51186,1.0,76.0,15,2.0,No
+E1370,Ritu Das,52.0,male,Operations ,Ops Associate,Kolkata,Masters,2020-11-22,,107739,3.0,73.0,10,4.0,No
+E1259,Suresh Reddy,26.0,Male,HR,HR Manager,Pune,Bachelors,03-14-2024,,"₹48,770",3.0,73.0,11,1.0,No
+E1151,Divya Mehta,55.0,Female,IT Support,Support Engineer,Bengaluru,PhD,09-Apr-2016,,25886,3.0,71.0,27,2.0,No
+E1510,Meera Das,,FEMALE,Marketing ,Brand Manager,Delhi,MBA,25/10/2012,,44999,2.0,69.0,9,1.0,No
+E1089,Ritu Gupta,22.0,Female,IT Support,Support Engineer,Pune,MBA,2016-10-25,11-Apr-2022,50564,4.0,70.0,1,1.0,Yes
+E1726,Rohan Nair,53.0,M,Operations,Ops Manager,Pune,PhD,2020-04-11,,81629,,63.0,9,,No
+E1271,Isha Joshi,35.0,Male, IT Support,Support Engineer,Mumbai,PhD,27/03/2016,,42409,3.0,27.0,7,5.0,No
+E1909,Kavya Patel,53.0,Female,it support,Support Engineer,Bengaluru,Diploma,2019-06-25,,68725,3.0,74.0,3,1.0,No
+E1730,Suresh Singh,25.0,Female,Finance,Finance Analyst,Mumbai,Masters,07/05/2019,,51877,4.0,25.0,9,4.0,No
+E1458,Neha Joshi,26.0,Female,Marketing,Brand Manager,Hyderabad,Diploma,2019-06-22,,38142 INR,5.0,56.0,14,2.0,No
+E1043,Rohan Bose,23.0,Male,sales,Sales Manager,Bangalore,Masters,06-Jul-2013,,56409,2.0,66.0,11,3.0,No
+E1187,Nikhil Verma,55.0,Female,Finance,Finance Analyst,Mumbai,MBA,09-Dec-2019,,60618,3.0,7.0,22,4.0,No
+E1781,SURESH BOSE,55.0,Male,HR,HR Manager,Hyderabad,MBA,17-Sep-2022,2010-01-01,,3.0,54.0,8,2.0,Yes
+E1028,Meera Iyer,,male,Sales,Sales Manager,Delhi,PhD,01-May-2021,,64399,3.0,15.0,9,4.0,No
+E1928,Anjali Reddy,58.0,Male,HR,HR Executive,,MBA,2019-03-28,22-Feb-2023,,4.0,0.0,23,1.0,Yes
+E1660,Amit Rao,28.0,Female,IT Support,IT Admin,Pune,Bachelors,19/09/2015,,58933,3.0,18.0,27,4.0,No
+E1769,Sneha Patel,55.0,Male, Sales,Sales Executive,Kolkata,Diploma,29/08/2018,,31747,3.0,52.0,14,3.0,No
+E1068,Sneha Rao,47.0,Female,IT Support,Support Engineer,Delhi,Diploma,2016-09-28,,,2.0,51.0,13,3.0,No
+E1545,Rohan Bose,41.0,Male,Sales,Sales Manager,Delhi,Bachelors,2023-07-18,01-31-2024,61791,0.0,54.0,12,5.0,Yes
+E1174,Kavya Nair,21.0,Male,Operations,Ops Manager,Bengaluru,PhD,21/09/2016,,48876,4.0,67.0,21,2.0,No
+E1402,Rohan Gupta,28.0,female,Operations,Ops Manager,Hyderabad,PhD,20/09/2019,,53911,3.0,26.0,8,4.0,No
+E1919,Sanjay Bose,41.0,Female,IT Support,Support Engineer,Bangalore,PhD,07/09/2017,,65702,4.0,78.0,24,1.0,No
+E1757,Sanjay Iyer,50.0,Female ,IT SUPPORT,Support Engineer,Bangalore,PhD,2015/10/07,,Rs. 69868,3.0,23.0,17,,No
+E1493,Priya Mehta,24.0,Male,Finance,Accountant,Kolkata,PhD,2018-04-03,,30288,4.0,57.0,27,4.0,No
+E1316,Karan Bose,54.0,Male,Engineering,Software Engineer,Kolkata,PhD,02-Apr-2018,07-Sep-2022,28641,5.0,49.0,3,2.0,Yes
+E1870,Rohan Joshi,59.0,Female,Engineering,Senior Engineer,Kolkata,PhD,2015-04-02,,66461,1.0,13.0,12,3.0,No
+E1322,Sanjay Rao,,Female,HR,HR Manager,Hyderabad,Masters,2024/04/03,,82416,,38.0,29,1.0,No
+E1723,Vikram Patel,48.0,MALE ,HR,HR Executive,Mumbai,PhD,2015-05-22,,47050,3.0,2.0,5,2.0,No
+E1201,Arjun Sharma,53.0, Male, HR,HR Manager,Kolkata,MBA,22/01/2022,,43339,3.0,41.0,4,1.0,No
+E1253,Kavya Chopra,34.0,Male,Marketing,Marketing Executive,Bengaluru,,05/06/2012,,95426,2.0,52.0,0,1.0,No
+E1471,Pooja Singh,54.0,Male,Marketing,Marketing Executive,Chennai,PhD,12/04/2014,2015-12-09,75450,3.0,71.0,22,3.0,Yes
+E1118,Meera Mehta,39.0,Female,IT Support ,IT Admin,Delhi,Diploma,2018-06-20,,46232,4.0,13.0,27,5.0,No
+E1625,Sanjay Singh,31.0, Male,Marketing,Brand Manager,Hyderabad,Masters,2014-09-02,17-Jul-2015,51589,3.0,42.0,0,1.0,Yes
+E1098,Divya Nair,41.0,Female,Engineering,Senior Engineer,Chennai,Diploma,09-29-2020,,32356,2.0,78.0,2,4.0,No
+E1325,Rahul Iyer,53.0,Female,SALES,Sales Executive,Hyderabad,MBA,13-Nov-2021,,57895,4.0,72.0,12,3.0,No
+E1561,Meera Khan,34.0,Male,Finance,Accountant,Hyderabad,PhD,25-May-2014,,52571,3.0,0.0,6,1.0,No
+E1292,Rohan Joshi,35.0,Male,Operations ,Ops Associate,Delhi,PhD,10-26-2022,,18000,4.0,40.0,14,,Yes
+E1760,Divya Singh,58.0,Female,HR,HR Executive,Pune,MBA,2017/02/06,,60159,4.0,45.0,29,4.0,No
+E1901,Priya Sharma,56.0,Female,Finance,Finance Analyst,Delhi,PhD,01-29-2012,2010-01-01,81270,3.0,18.0,6,4.0,Yes
+E1244,Rohan Das,55.0,Male,Engineering,Tech Lead,Bengaluru,PhD,12/11/2017,,51833,2.0,56.0,24,3.0,No
+E1647,Sneha Khan,48.0, Male, IT Support,IT Admin,Kolkata,Masters,05-18-2020,,97758,4.0,13.0,18,5.0,No
+E1009,Divya Patel,39.0,Female,Finance,Finance Analyst,Delhi,MBA,06-16-2020,,43510,4.0,75.0,13,1.0,No
+E1529,Aarav Nair,39.0,Female,Engineering,Software Engineer,Kolkata,Masters,03-22-2019,,"₹73,680",5.0,25.0,1,3.0,No
+E1717,Meera Iyer,34.0,Male,Marketing,Brand Manager,Bengaluru,,2020-11-08,,30944,1.0,3.0,14,3.0,No
+E1789,Meera Nair,43.0,Female, Sales,Sales Manager,Mumbai,Diploma,27-Oct-2017,,36306,4.0,5.0,6,,No
+E1026,Suresh Mehta,27.0,male,HR,HR Executive,Mumbai,Bachelors,27-Sep-2018,,31078,4.0,39.0,21,4.0,No
+E1632,Suresh Joshi,36.0,Male,Finance,Finance Analyst,Mumbai,Masters,15/05/2023,,39094,2.0,45.0,15,3.0,No
+E1222,Sneha Chopra,38.0,Female,Sales,Sales Executive,Delhi,Bachelors,2012-06-30,11-28-2017,66620,4.0,22.0,29,3.0,Yes
+E1570,Kavya Chopra,37.0,F,Operations,Ops Associate,Chennai,Diploma,01-14-2019,01-24-2020,68790,3.0,4.0,8,4.0,Yes
+E1942,Pooja Sharma,24.0,Female,Operations,Ops Associate,Hyderabad,MBA,2019/01/02,,39028,5.0,18.0,29,4.0,No
+E1039,Sanjay Verma,41.0,Male,Operations,Ops Associate,Pune,Bachelors,2014/01/10,,35487,,3.0,4,5.0,No
+E1087,Pooja Das,38.0,Female, Marketing,Brand Manager,Chennai,Masters,02-25-2012,23/11/2012,27954,3.0,77.0,13,2.0,Yes
+E1095,,48.0, Male,Marketing,Marketing Executive,Mumbai,Masters,2022/06/04,,"₹86,553",1.0,,6,1.0,No
+E1599,Neha Bose,47.0,Female,Marketing,Brand Manager,,PhD,08-Aug-2020,2023-08-07,62912 INR,4.0,60.0,27,,Yes
+E1060,Isha Singh,23.0,Male,Operations,Ops Manager,Pune,MBA,25/09/2020,,"₹64,643",2.0,,17,3.0,No
+E1282,Amit Joshi,35.0,Female,Marketing,Brand Manager,Bangalore,Masters,30/10/2018,,75489,3.0,25.0,15,1.0,No
+E1171,,58.0,MALE ,HR,HR Executive,Delhi,MBA,07-Aug-2017,,95703,3.0,48.0,22,5.0,No
+E1520,Priya Das,34.0,Male,Finance,Finance Analyst,Chennai,Masters,04-18-2019,,18904,1.0,60.0,9,3.0,No
+E1165,Aarav Reddy,34.0,Male,IT Support,Support Engineer,Pune,MBA,2020-06-01,,65651,5.0,18.0,14,1.0,No
+E1873,Karan Das,52.0,Female,Finance,Accountant,Chennai,,2021/01/09,,81983 INR,4.0,55.0,19,4.0,No
+E1361,Isha Das,54.0,MALE ,Operations,Ops Manager,Mumbai,Masters,17/12/2016,,66480,1.0,6.0,4,4.0,No
+E1766,Vikram Joshi,58.0,Male,Sales,Sales Manager,Mumbai,Diploma,27/04/2022,,49234,1.0,38.0,0,3.0,No
+E1880,Amit Verma,33.0,female,Engineering,Senior Engineer,Chennai,Masters,11-Aug-2015,,55210,4.0,76.0,14,5.0,No
+E1623,Divya Gupta,46.0,FEMALE,Operations,Ops Manager,Mumbai,,2017-01-20,,42889,1.0,44.0,22,4.0,No
+E1735,Nikhil Patel,42.0,Female,Engineering,Software Engineer,Bengaluru,Masters,11-23-2023,,49876 INR,3.0,11.0,8,5.0,No
+E1696,Meera Rao,29.0,Female,Marketing,Brand Manager,Mumbai,PhD,11-16-2014,13/06/2015,37501,3.0,8.0,5,4.0,Yes
+E1230,Divya Reddy,56.0,male,HR,HR Manager,Kolkata,Bachelors,2020-04-24,,68196,3.0,72.0,16,4.0,No
+E1450,Amit Patel,58.0,Male,HR,HR Executive,Bangalore,PhD,28/02/2024,,Rs. 62598,3.0,58.0,25,1.0,No
+E1681,Isha Iyer,,Male,Finance,Finance Analyst,Bengaluru,MBA,2012-09-12,04-26-2013,60082,3.0,47.0,5,3.0,Yes
+E1252,Rohan Verma,23.0,Female,Sales,Sales Manager,Chennai,PhD,14/04/2018,,60062,3.0,68.0,23,1.0,No
+E1223,Meera Khan,50.0,MALE ,Engineering,Tech Lead,Hyderabad,PhD,07-19-2018,,77411,5.0,52.0,21,2.0,No
+E1582,Amit Mehta,52.0,Male,IT Support,Support Engineer,Chennai,MBA,23/01/2020,,90747,2.0,6.0,17,4.0,No
+E1740,Priya Bose,24.0,Female,Finance,Finance Analyst,Kolkata,PhD,26-Mar-2018,05-Apr-2022,52050,2.0,43.0,15,3.0,Yes
+E1869,Vikram Gupta,40.0,Male,HR,HR Executive,Chennai,Masters,23-Oct-2012,,"55,117",2.0,19.0,18,2.0,No
+E1228,Isha Singh,27.0,Male,Engineering,Tech Lead,Hyderabad,Masters,09/06/2014,,26898,3.0,62.0,27,4.0,No
+E1956,Meera Das,56.0,Female,Operations,Ops Manager,Chennai,PhD,13/10/2018,,60204,4.0,60.0,4,3.0,No
+E1308,Vikram Mehta,45.0,FEMALE,IT Support,IT Admin,,Bachelors,06-16-2016,20/08/2021,Rs. 67290,,10.0,11,3.0,Yes
+E1658,Rohan Mehta,35.0,Female, Marketing,Brand Manager,Mumbai,Diploma,2019/06/03,06/01/2023,66088,2.0,29.0,7,2.0,Yes
+E1554,Vikram Nair,42.0,F,IT Support,Support Engineer,Hyderabad,PhD,15-Aug-2015,,104212,4.0,43.0,22,5.0,No
+E1489,Priya Reddy,48.0,F,Engineering,Senior Engineer,Bangalore,Masters,2016-04-03,,56462,,42.0,8,3.0,No
+E1155,Divya Verma,39.0,Male,IT Support ,IT Admin,Mumbai,Diploma,10-Aug-2022,,"₹85,034",,20.0,24,4.0,No
+E1513,Nikhil Sharma,,Male,Engineering,Senior Engineer,Delhi,Masters,2016/12/09,,76528,2.0,23.0,14,1.0,No
+E1713,Rohan Joshi,45.0,Female,Sales,Sales Executive,Mumbai,MBA,14/11/2019,10/04/2020,74082,2.0,10.0,13,3.0,Yes
+E1671,Nikhil Nair,27.0,Female,Finance,Accountant,Mumbai,Masters,2023-04-15,,35492,3.0,68.0,27,1.0,No
+E1819,Sneha Sharma,34.0, Male,Sales,Sales Executive,Pune,MBA,11/10/2017,02/03/2022,Rs. 87003,2.0,39.0,24,4.0,Yes
+E1514,Neha Reddy,25.0,Female,marketing,Brand Manager,Hyderabad,PhD,02/12/2022,,67326,3.0,53.0,24,3.0,No
+E1168,Rohan Nair,45.0,Female,Marketing,Brand Manager,Pune,,2013/05/12,04-19-2017,80034,,18.0,17,4.0,Yes
+E1042,Suresh Verma,50.0,Male,HR,HR Executive,Pune,MBA,2021-01-27,,"₹63,664",5.0,,7,1.0,No
+E1488,,28.0,F,FINANCE,Accountant,Bengaluru,PhD,04-26-2014,,56393,4.0,26.0,11,2.0,No
+E1885,Priya Gupta,27.0,Male,HR,HR Executive,Kolkata,Diploma,07-21-2017,,68798,,29.0,3,2.0,No
+E1686,Arjun Gupta,25.0,Male,Operations,Ops Associate,Kolkata,Bachelors,07-Feb-2024,,63081 INR,4.0,77.0,2,4.0,No
+E1295,Meera Bose,49.0,M,Operations,Ops Manager,Bengaluru,Masters,2015-09-29,,55941,3.0,69.0,15,3.0,No
+E1782,Arjun Das,40.0,Male,finance,Finance Analyst,Mumbai,MBA,08-Aug-2013,14-Nov-2013,73136,5.0,61.0,0,3.0,Yes
+E1802,Pooja Mehta,37.0,Female,IT Support,Support Engineer,Mumbai,MBA,2021-04-06,09/09/2026,44690,1.0,38.0,0,1.0,Yes
+E1445,Rohan Das,59.0,Male,Operations,Ops Manager,Chennai,Masters,06-13-2023,,50960,3.0,78.0,28,3.0,No
+E1290,Meera Verma,37.0,Male,Finance,Accountant,Pune,Masters,23-Dec-2013,,18000,3.0,61.0,7,,No
+E1760,Divya Singh,58.0,Female,HR,HR Executive,Pune,MBA,2017/02/06,,60159,4.0,45.0,29,4.0,No
+E1021,Nikhil Bose,48.0, Male,Marketing,Brand Manager,Hyderabad,Bachelors,02-15-2018,,73307,3.0,19.0,9,4.0,No
+E1972,Anjali Joshi,38.0,Female,Marketing,Marketing Executive,Mumbai,Masters,2017/07/10,,Rs. 57353,4.0,56.0,7,2.0,No
+E1231,Sneha Rao,58.0,Female,Engineering,Software Engineer,Mumbai,MBA,22/06/2021,,,,24.0,18,1.0,No
+E1635,Rohan Iyer,25.0,Female,Finance,Finance Analyst,Delhi,Bachelors,12-25-2013,,42204,3.0,53.0,7,4.0,No
+E1960,Anjali Rao,30.0,Male,Marketing,Marketing Executive,Pune,MBA,18/04/2019,,30086,2.0,30.0,4,2.0,No
+E1639,Nikhil Gupta,29.0,Male,Engineering,Senior Engineer,Kolkata,PhD,08-Apr-2022,,Rs. 49256,2.0,53.0,8,4.0,No
+E1062,Anjali Das,54.0,Female,Operations,Ops Manager,Pune,Bachelors,06/10/2021,,66329,2.0,71.0,7,2.0,No
+E1796,Suresh Khan,58.0,Male, Marketing,Brand Manager,,Diploma,2016-02-12,2017-01-12,66180,,30.0,25,4.0,Yes
+E1469,Amit Sharma,34.0,Male, Engineering,Software Engineer,Pune,,07-22-2022,,64227,3.0,7.0,25,1.0,No
+E1464,Priya Rao,59.0,Male,Engineering,Tech Lead,Kolkata,,21-May-2019,,"₹75,541",3.0,63.0,15,,No
+E1154,Sneha Nair,23.0,Female ,HR,HR Manager,Pune,PhD,06-28-2015,,67754,4.0,44.0,19,3.0,No
+E1358,Rohan Khan,28.0,Male,Finance,Accountant,Chennai,PhD,12/08/2013,,53752,3.0,19.0,8,1.0,No
+E1139,Sneha Nair,25.0,male,Finance,Finance Analyst,,Bachelors,18-Jul-2016,,64705,4.0,52.0,23,1.0,No
+E1780,Vikram Nair,52.0,Female,Operations,Ops Associate,Chennai,Diploma,2014-10-31,,32123,,38.0,29,3.0,No
+E1260,Ritu Reddy,58.0,Female,FINANCE,Finance Analyst,Delhi,PhD,12/10/2022,,18000,2.0,78.0,18,2.0,No
+E1817,Pooja Joshi,51.0,MALE ,HR,HR Manager,Delhi,Masters,03-29-2017,,"61,593",3.0,17.0,19,2.0,No
+E1979,Divya Khan,59.0,Female,Marketing,Marketing Executive,Mumbai,MBA,2022-08-02,,88566,3.0,9.0,-3,3.0,No
+E1617,Aarav Chopra,,Female ,HR,HR Executive,Mumbai,Diploma,13-Jul-2019,,50723,3.0,43.0,13,4.0,No
+E1864,Sneha Reddy,21.0,FEMALE,ENGINEERING,Senior Engineer,Kolkata,Masters,2014-11-20,,38873,3.0,29.0,4,,No
+E1496,Sanjay Mehta,28.0,Female,HR,HR Manager,Pune,PhD,2012/04/02,,34261,4.0,24.0,6,,No
+E1261,Priya Patel,46.0,Female,Engineering,Senior Engineer,Hyderabad,PhD,30/10/2017,,54907,4.0,0.0,16,4.0,No
+E1680,Rahul Singh,22.0,Female,Finance,Finance Analyst,Bengaluru,Bachelors,11/07/2020,,83569,4.0,45.0,25,3.0,No
+E1443,Vikram Khan,24.0,Female,HR,HR Executive,Mumbai,Masters,27-Mar-2013,,70906,1.0,62.0,29,4.0,No
+E1070,Ritu Das,35.0,Female, Operations,Ops Manager,Pune,Diploma,06-May-2017,,38942,3.0,63.0,28,4.0,No
+E1976,Sneha Bose,24.0,Male,HR,HR Manager,Bangalore,Diploma,19-Jul-2022,,61319,3.0,61.0,23,4.0,No
+E1608,Sneha Patel,50.0,Male,IT Support,IT Admin,Chennai,Diploma,2020-05-15,,109164,3.0,61.0,18,1.0,No
+E1398,Amit Khan,,Female,Marketing,Brand Manager,Pune,MBA,03-27-2020,,40331,3.0,44.0,14,5.0,No
+E1012,Rahul Verma,52.0,M,IT Support,IT Admin,Delhi,PhD,18-Jun-2014,,65782,10.0,0.0,14,4.0,No
+E1145,Karan Gupta,47.0,Female,Finance,Accountant,Delhi,PhD,24-Apr-2014,,70490,4.0,6.0,12,5.0,No
+E1500,Isha Nair,59.0,Male,Operations,Ops Associate,Bengaluru,PhD,26-Dec-2020,,58309,3.0,75.0,7,3.0,No
+E1945,Isha Das,41.0,Male,Sales,Sales Manager,Hyderabad,Masters,24-Sep-2023,,25251 INR,4.0,25.0,21,2.0,No
+E1475,Sanjay Chopra,41.0,Male,Operations,Ops Associate,Pune,MBA,2023/06/01,,76926,,24.0,17,2.0,No
+E1401,Rahul Joshi,43.0,Female,Finance,Finance Analyst,Hyderabad,Bachelors,24-May-2012,2013/10/07,57038,5.0,77.0,5,,Yes
+E1793,Rohan Rao,28.0,Female,Engineering,Senior Engineer,Bangalore,PhD,28/08/2018,,74514,2.0,40.0,4,5.0,No
+E1941,Arjun Singh,40.0,MALE ,Operations,Ops Manager,Mumbai,Masters,2021-10-21,,72815,2.0,1.0,3,4.0,No
+E1071,Ritu Nair,54.0,Male,Finance ,Finance Analyst,Hyderabad,MBA,04-16-2023,,83548,3.0,38.0,28,5.0,No
+E1509,Sneha Joshi,23.0,Male,Marketing,Marketing Executive,Bengaluru,PhD,2020-08-04,,84054,,0.0,21,1.0,No
+E1221,Nikhil Singh,34.0,Male,Finance,Finance Analyst,Mumbai,MBA,15/09/2023,12-Sep-2026,64589,,78.0,25,3.0,Yes
+E1672,Amit Singh,24.0,Female ,Finance,Accountant,Pune,MBA,07-Apr-2015,,56591 INR,3.0,12.0,5,5.0,No
+E1876,Aarav Bose,22.0,Male,Sales,Sales Manager,Bengaluru,Masters,31-Aug-2016,,20599,4.0,65.0,20,1.0,No
+E1317,Aarav Iyer,,Male,Marketing,Marketing Executive,Mumbai,Diploma,2013-05-19,,104585,3.0,49.0,28,5.0,No
+E1010,Rohan Das,45.0, Male,Operations ,Ops Associate,Delhi,PhD,2022/04/05,,70863,4.0,56.0,13,5.0,No
+E1150,Pooja Singh,55.0,FEMALE,Operations,Ops Associate,Delhi,Masters,16/07/2017,2019-12-25,59648,3.0,76.0,29,2.0,Yes
+E1935,Ritu Reddy,52.0,Male,Marketing,Marketing Executive,Kolkata,Masters,01/11/2022,,57338,4.0,22.0,0,3.0,No
+E1318,Priya Iyer,33.0,Male, HR,HR Manager,Hyderabad,Masters,29/08/2016,,55811,2.0,61.0,18,2.0,No
+E1404,Ritu Gupta,59.0,Male,IT Support,IT Admin,Kolkata,Masters,06-20-2022,05/08/2024,20523,3.0,27.0,7,4.0,Yes
+E1616,Ritu Iyer,34.0,Female,IT Support,Support Engineer,Chennai,Bachelors,2020-06-04,,56724,3.0,51.0,15,,No
+E1854,Rohan Chopra,46.0,Female,HR,HR Manager,Delhi,Diploma,22-Mar-2016,2010-01-01,114790,2.0,,2,5.0,Yes
+E1374,Nikhil Patel,32.0,Female,IT Support,Support Engineer,Hyderabad,Bachelors,2019-06-21,,45479,1.0,52.0,13,2.0,No
+E1041,Vikram Joshi,21.0,Female,Sales,Sales Manager,Bangalore,Bachelors,2015-11-22,,51781,3.0,61.0,26,1.0,No
+E1714,Ritu Rao,49.0,male,Operations ,Ops Associate,Hyderabad,Masters,06-May-2016,01-Nov-2019,84165 INR,3.0,19.0,14,1.0,Yes
+E1719,Rahul Mehta,38.0,Female,finance,Finance Analyst,Mumbai,Diploma,06-Aug-2019,,Rs. 78183,4.0,23.0,26,1.0,No
+E1114,Rohan Sharma,38.0,Male,Engineering,Senior Engineer,Pune,Diploma,07-Mar-2012,,30098,3.0,66.0,21,1.0,No
+E1495,Kavya Iyer,48.0,Male,HR,HR Manager,Bangalore,Bachelors,2018/11/07,,"103,717",4.0,17.0,14,3.0,No
+E1416,Sanjay Singh,27.0,Female,IT Support,IT Admin,Kolkata,Masters,02-19-2012,31-Mar-2015,73570,3.0,54.0,4,5.0,Yes
+E1170,Sanjay Gupta,51.0,male,HR,HR Manager,Chennai,PhD,01-18-2023,,42137,3.0,19.0,27,3.0,No
+E1982,Meera Joshi,47.0,M,Sales,Sales Manager,Hyderabad,Diploma,02-Dec-2020,2026-03-22,39922,3.0,53.0,23,4.0,Yes
+E1034,Meera Iyer,,Female,Sales,Sales Executive,Delhi,PhD,07/03/2022,,56827,3.0,71.0,9,1.0,No
+E1206,Divya Bose,28.0,Female,Marketing,Brand Manager,Hyderabad,MBA,03-Oct-2012,10-May-2015,79748,,19.0,17,5.0,Yes
+E1045,Sneha Khan,40.0,Male,Sales,Sales Manager,Bangalore,Diploma,2023-12-22,,56731,1.0,40.0,5,2.0,No
+E1621,Suresh Joshi,28.0,Male,Sales,Sales Manager,Bangalore,Bachelors,04-26-2017,,48542,3.0,59.0,20,3.0,No
+E1542,Sneha Mehta,57.0,Male,FINANCE,Finance Analyst,Mumbai,Bachelors,05-17-2023,,71423,3.0,70.0,19,2.0,No
+E1007,Pooja Chopra,27.0,F,Finance,Accountant,Chennai,Bachelors,16-Jul-2012,2010-01-01,"₹68,616",4.0,29.0,29,3.0,Yes
+E1192,Rohan Chopra,,Female,Finance,Finance Analyst,Pune,PhD,2016-09-27,02-15-2019,"₹52,763",3.0,48.0,2,1.0,Yes
+E1801,Karan Sharma,22.0,MALE ,Engineering,Tech Lead,Bengaluru,MBA,2020/06/12,,27044,,63.0,16,2.0,No
+E1240,Divya Das,34.0,Female,Engineering,Senior Engineer,Chennai,,25-Jun-2012,,69100,4.0,18.0,4,4.0,No
+E1084,Priya Rao,58.0,Male,IT Support,Support Engineer,Delhi,Bachelors,24/10/2018,,64046,3.0,74.0,4,2.0,No
+E1708,Karan Nair,21.0,Female,Marketing,Brand Manager,Bengaluru,Masters,18-Nov-2012,,32758,,38.0,14,1.0,No
+E1695,Nikhil Chopra,49.0,Male,Engineering,Senior Engineer,Bengaluru,PhD,05-Jan-2022,,73368,3.0,51.0,2,1.0,No
+E1826,Sanjay Patel,51.0,Female,Engineering,Senior Engineer,Hyderabad,PhD,16-Mar-2020,,1,4.0,50.0,28,3.0,No
+E1470,Nikhil Chopra,39.0,Female,IT Support,Support Engineer,Bengaluru,PhD,14/02/2020,17-Sep-2022,69787,3.0,21.0,1,5.0,Yes
+E1556,Sneha Gupta,22.0,Male,OPERATIONS,Ops Manager,Bangalore,PhD,03-Oct-2022,,84354,4.0,9.0,22,2.0,No
+E1477,Divya Singh,34.0,MALE ,Operations,Ops Associate,Kolkata,MBA,17-Mar-2015,2015-10-05,78731,2.0,47.0,15,3.0,Yes
+E1251,Meera Sharma,56.0,Female, IT Support,IT Admin,Hyderabad,Diploma,08/01/2019,,52774,3.0,7.0,8,1.0,Yes
+E1659,Suresh Reddy,26.0,Female,Engineering,Senior Engineer,Pune,PhD,01/11/2014,,46367,4.0,78.0,27,1.0,No
+E1239,Pooja Nair,46.0,Female,Engineering,Software Engineer,Chennai,PhD,2014/09/11,,"₹82,644",,,10,1.0,No
+E1888,Priya Bose,26.0,Female,HR ,HR Executive,Hyderabad,Diploma,05-19-2017,2018/08/08,77904,3.0,17.0,4,4.0,Yes
+E1273,Priya Sharma,25.0,Male,Marketing,Marketing Executive,Chennai,MBA,12/04/2021,,23787,4.0,32.0,3,1.0,No
+E1866,Rohan Sharma,53.0,Female,HR,HR Executive,Pune,Bachelors,29-Dec-2012,,29553,1.0,25.0,20,1.0,No
+E1311,Rohan Bose,24.0,F,Marketing,Marketing Executive,Bangalore,PhD,01-Dec-2020,,66728,3.0,15.0,27,5.0,No
+E1186,Rahul Nair,47.0,Female,HR,HR Manager,Pune,PhD,03-13-2014,,36758,3.0,15.0,26,4.0,No
+E1858,Vikram Chopra,28.0,Female,Marketing,Brand Manager,Kolkata,PhD,2019-04-24,,68347,2.0,,1,2.0,No
+E1565,Neha Sharma,,Female ,HR,HR Manager,Kolkata,MBA,22/03/2020,03-14-2023,59088,1.0,8.0,4,3.0,Yes
+E1862,Kavya Sharma,45.0,Female,Sales,Sales Manager,Hyderabad,MBA,2012-12-09,,44887,2.0,16.0,20,3.0,No
+E1553,Arjun Patel,35.0,Female,Finance,Finance Analyst,Pune,Bachelors,2022/12/06,,76306,2.0,49.0,9,5.0,No
+E1404,Ritu Gupta,59.0,Male,IT Support,IT Admin,Kolkata,Masters,06-20-2022,05/08/2024,20523,3.0,27.0,7,4.0,Yes
+E1670,Priya Mehta,38.0,Female,Finance,Finance Analyst,Kolkata,Masters,2017-09-21,,81143,,31.0,26,1.0,No
+E1136,Vikram Verma,55.0,Female,Finance,Finance Analyst,Bangalore,Diploma,2018-01-12,,64833,,78.0,7,3.0,No
+E1774,Anjali Bose,52.0,Female, IT Support,IT Admin,Chennai,MBA,2015-12-15,,77486,3.0,45.0,25,2.0,No
+E1853,Priya Joshi,40.0,FEMALE,Marketing,Marketing Executive,Bengaluru,PhD,2019-03-22,11-Sep-2020,65920,3.0,5.0,7,3.0,Yes
+E1377,AMIT VERMA,22.0,Female,Operations,Ops Associate,Kolkata,Bachelors,2022-09-07,,28549,4.0,17.0,22,4.0,No
+E1256,Neha Singh,40.0,Female,Sales,Sales Executive,Bengaluru,Masters,06-25-2014,,Rs. 60075,3.0,24.0,11,3.0,No
+E1829,Sneha Singh,37.0,Male,IT Support,IT Admin,Pune,PhD,20-Jun-2021,,51075,1.0,,16,4.0,No
+E1662,Nikhil Mehta,29.0,Male,Finance,Finance Analyst,Delhi,,01-24-2015,,90904,4.0,70.0,0,4.0,No
+E1017,Ritu Chopra,30.0,male,Marketing,Marketing Executive,Chennai,Diploma,2012/06/05,,,3.0,73.0,8,3.0,No
+E1859,Anjali Iyer,33.0,Female,Sales,Sales Executive,Chennai,MBA,05-Mar-2016,,60350,4.0,79.0,8,5.0,No
+E1381,Karan Iyer,33.0,Female ,Finance,Accountant,Pune,Bachelors,2019-11-21,,56720,4.0,16.0,1,2.0,No
+E1701,Isha Nair,38.0,F,HR,HR Manager,Delhi,MBA,26-Jan-2014,,113435,3.0,29.0,2,3.0,No
+E1082,Sanjay Reddy,,FEMALE,Finance,Finance Analyst,Kolkata,Bachelors,26-Oct-2019,,42733,3.0,25.0,4,5.0,No
+E1350,Rohan Mehta,42.0,Female , IT Support,Support Engineer,Mumbai,PhD,11-19-2023,,74594,3.0,21.0,20,2.0,No
+E1943,Isha Joshi,55.0,male,hr,HR Executive,Kolkata,MBA,2017-08-06,,64306,4.0,44.0,5,5.0,No
+E1727,Priya Chopra,22.0,Female,IT Support,Support Engineer,Chennai,Bachelors,12-19-2022,,21663,1.0,1.0,9,2.0,No
+E1804,Meera Bose,23.0,Female,IT Support,Support Engineer,Chennai,Masters,19-Aug-2018,,66964,3.0,19.0,20,,No
+E1088,Neha Verma,,Female,hr,HR Executive,Kolkata,Diploma,13/06/2017,,70483,4.0,24.0,16,1.0,No
+E1720,Aarav Das,24.0,Female,Finance,Accountant,Bengaluru,Bachelors,12-Mar-2013,,65190,1.0,77.0,13,4.0,No
+E1296,Anjali Khan,43.0,Female,IT Support,IT Admin,Chennai,Masters,05-May-2017,13/03/2021,48784,3.0,13.0,23,4.0,Yes
+E1002,Ritu Verma,59.0,FEMALE, Operations,Ops Associate,Mumbai,Bachelors,27-Jun-2018,,62556,4.0,41.0,3,5.0,No
+E1343,Priya Verma,48.0,Female,Operations,Ops Manager,Hyderabad,Diploma,2013/05/03,,74984,4.0,18.0,23,5.0,No
+E1397,Karan Rao,46.0,Male,IT Support ,IT Admin,Pune,MBA,2018-07-06,,89247,2.0,48.0,12,3.0,No
+E1006,Rahul Rao,55.0,Male,IT Support,IT Admin,Pune,Bachelors,2017-06-28,,51433,2.0,29.0,14,3.0,No
+E1893,Divya Mehta,54.0,Male,IT Support,IT Admin,Delhi,Diploma,12/05/2016,,42252,3.0,56.0,28,3.0,No
+E1691,Divya Chopra,,Female,HR,HR Manager,Hyderabad,Diploma,02-20-2014,10/07/2014,84309,4.0,11.0,25,1.0,Yes
+E1197,Divya Singh,39.0,Male,Marketing,Marketing Executive,Mumbai,Masters,2012-02-08,,74485,4.0,53.0,14,5.0,No
+E1341,Karan Das,50.0,Female,Marketing ,Brand Manager,Bengaluru,PhD,02-Jun-2016,01-28-2019,56592,3.0,6.0,14,3.0,Yes
+E1075,Arjun Gupta,57.0,Male,Finance,Accountant,Kolkata,,12-Jun-2018,,58660,5.0,13.0,24,3.0,No
+E1278,Suresh Das,25.0,Male,Engineering,Tech Lead,Mumbai,Diploma,10-16-2017,,71410,2.0,78.0,3,4.0,No
+E1600,Amit Sharma,43.0,Female, Operations,Ops Associate,Pune,Bachelors,28-Mar-2013,,76707,5.0,25.0,15,3.0,No
+E1833,Sneha Chopra,38.0,Female,Finance,Accountant,Bengaluru,PhD,17-Oct-2021,,75155,4.0,22.0,15,4.0,No
+E1462,Neha Sharma,28.0,Female ,HR,HR Executive,Kolkata,PhD,05-13-2015,,59310,3.0,78.0,10,2.0,No
+E1112,Arjun Verma,23.0,male,Operations,Ops Manager,Kolkata,Diploma,2013-06-05,,81705,,5.0,2,2.0,No
+E1069,Neha Bose,44.0,Male,finance,Finance Analyst,Delhi,,13/01/2014,17/06/2016,29322,3.0,18.0,22,2.0,Yes
+E1675,Suresh Joshi,32.0,Male,Marketing,Marketing Executive,Chennai,MBA,21/07/2023,08-Apr-2025,58082,4.0,47.0,19,1.0,Yes
+E1269,Sanjay Singh,47.0,Male,Engineering,Senior Engineer,,,17-Sep-2015,,,2.0,33.0,6,1.0,No
+E1916,Rohan Sharma,43.0,female,Engineering,Tech Lead,Bangalore,Masters,09/09/2014,,80343,2.0,69.0,28,,No
+E1957,Divya Mehta,46.0,Male,Operations,Ops Manager,Delhi,Diploma,07-28-2016,,"₹18,000",2.0,4.0,18,2.0,No
+E1424,Ritu Das,41.0, Male,HR,HR Manager,Mumbai,MBA,06-15-2023,,72382,5.0,,15,1.0,No
+E1047,Rahul Sharma,50.0,Male,HR,HR Manager,Kolkata,Masters,07-21-2020,,42436,4.0,46.0,0,,No
+E1254,Nikhil Singh,54.0,Male,Finance,Accountant,Kolkata,Masters,20-Oct-2012,,42115,3.0,36.0,24,1.0,No
+E1338,Arjun Singh,38.0,male,HR,HR Manager,Chennai,PhD,05/03/2012,,77912,3.0,72.0,7,3.0,No
+E1892,Anjali Singh,44.0,Male,IT Support,Support Engineer,Bangalore,Masters,22/12/2022,,63907,3.0,40.0,26,3.0,No
+E1001,Rahul Iyer,46.0,Male,Operations,Ops Associate,Chennai,Bachelors,2013-02-05,2017-05-23,75009,4.0,35.0,6,1.0,Yes
+E1380,Kavya Gupta,50.0,Male,Operations,Ops Associate,Hyderabad,Diploma,2016-07-30,,64736,3.0,9.0,13,1.0,No
+E1663,Amit Verma,44.0,Male,HR,HR Manager,Bengaluru,MBA,06-26-2019,,51058,2.0,67.0,6,3.0,No
+E1800,Karan Rao,44.0,Female,Operations,Ops Manager,Mumbai,MBA,01/03/2013,,32209,4.0,27.0,10,2.0,No
+E1905,Neha Khan,26.0,Female,Engg,Software Engineer,Hyderabad,Masters,09-20-2021,,82153,5.0,44.0,28,4.0,No
+E1998,Suresh Sharma,59.0,Male,Engineering,Senior Engineer,Bangalore,Diploma,16-May-2023,,64808,4.0,59.0,9,5.0,No
+E1263,Ritu Verma,44.0,Female ,it support,Support Engineer,Hyderabad,Bachelors,21/06/2023,,21837 INR,3.0,,12,2.0,No
+E1904,Kavya Iyer,58.0,Female,Marketing,Marketing Executive,Kolkata,Bachelors,2022-11-23,,43507,5.0,20.0,8,4.0,No
+E1564,Ritu Rao,36.0,Female,IT Support,IT Admin,Chennai,PhD,2016-07-24,,72624,5.0,34.0,12,5.0,No
+E2000,Neha Iyer,32.0,Male,Finance,Finance Analyst,Pune,Bachelors,22/04/2017,,39839,,64.0,9,3.0,No
+E1832,Rohan Khan,,F,Sales,Sales Executive,Pune,,2015-07-08,,45461,4.0,78.0,1,4.0,No
+E1215,Neha Nair,34.0,Female,HR,HR Manager,Delhi,Diploma,05-26-2020,,45757,3.0,4.0,23,4.0,No
+E1115,Arjun Khan,44.0,Female,Engineering,Tech Lead,Hyderabad,MBA,2014-12-13,,29949,3.0,40.0,28,1.0,No
+E1539,Aarav Sharma,35.0,Male,Operations,Ops Manager,Hyderabad,PhD,2014-05-18,06-18-2015,Rs. 48463,3.0,78.0,7,5.0,Yes
+E1530,Meera Rao,46.0,Male,Marketing,Marketing Executive,Pune,PhD,2014/05/07,,82461,4.0,30.0,29,3.0,No
+E1989,Rohan Nair,59.0,Male,Operations,Ops Associate,Hyderabad,Diploma,23-Dec-2019,26-May-2025,54644,4.0,19.0,2,1.0,Yes
+E1872,Priya Reddy,55.0,Female,Finance,Accountant,Hyderabad,Bachelors,19-Nov-2020,,44889,3.0,17.0,12,5.0,No
+E1580,Ritu Chopra,38.0,Male,HR,HR Manager,Delhi,Diploma,12-26-2018,,52155,3.0,24.0,17,2.0,No
+E1933,Pooja Patel,59.0,Female ,Sales ,Sales Executive,Hyderabad,MBA,04-22-2014,,87791,1.0,16.0,3,2.0,No
+E1200,Pooja Rao,999.0,female,HR,HR Executive,Bengaluru,Diploma,11-19-2012,,84898,,11.0,12,1.0,No
+E1339,Ritu Gupta,57.0,Male,hr,HR Executive,Pune,MBA,2021-05-27,12-15-2021,86240,4.0,1.0,26,4.0,Yes
+E1763,Isha Chopra,-5.0,Male,Marketing,Brand Manager,Delhi,Diploma,12-27-2022,,34414,2.0,5.0,16,5.0,No
+E1515,Rahul Iyer,35.0,Female,IT Support,IT Admin,,Diploma,02/10/2012,,54592,3.0,34.0,9,4.0,No
+E1656,Suresh Singh,36.0,Female,Operations,Ops Manager,Delhi,Diploma,22/11/2014,,18000,3.0,31.0,3,3.0,No
+E1860,Priya Patel,34.0,FEMALE,IT Support,IT Admin,Hyderabad,MBA,03-31-2016,,68034,3.0,7.0,2,1.0,No
+E1392,Suresh Khan,44.0,FEMALE,Sales,Sales Executive,Pune,Bachelors,26/06/2017,,39385,2.0,26.0,20,4.0,No
+E1983,Sneha Patel,44.0,Female,Operations,Ops Manager,Chennai,Diploma,28/11/2015,,30117,3.0,52.0,3,1.0,No
+E1375,Rohan Verma,48.0,Male,Engineering,Senior Engineer,Bangalore,MBA,04-23-2023,,"49,243",3.0,37.0,1,3.0,No
+E1518,Pooja Iyer,38.0,Male,IT Support,Support Engineer,Mumbai,Diploma,2014-12-04,,Rs. 59327,1.0,12.0,8,4.0,No
+E1840,Kavya Khan,25.0,Female,IT Support,IT Admin,Chennai,PhD,2014-07-05,2015/08/11,96497,5.0,51.0,12,2.0,Yes
+E1020,Isha Iyer,48.0,Male,IT Support,IT Admin,Kolkata,Masters,2020-11-24,,50611,3.0,36.0,28,1.0,No
+E1086,Isha Das,45.0,Male,IT Support,Support Engineer,Bengaluru,Bachelors,25/10/2022,,19929,3.0,2.0,20,3.0,No
+E1212,Amit Rao,25.0,Female,Sales,Sales Executive,Delhi,,2016/09/06,,64232,3.0,73.0,18,1.0,No
+E1654,Anjali Verma,33.0,Female,operations,Ops Manager,Bengaluru,PhD,2015/03/07,2016-12-15,64543,0.0,71.0,15,2.0,Yes
+E1604,Ritu Reddy,,M,IT Support,IT Admin,Chennai,MBA,2013-06-10,,63514,3.0,8.0,9,2.0,No
+E1861,Ritu Iyer,58.0,Female,Finance,Finance Analyst,Hyderabad,MBA,01-Oct-2019,,65927,3.0,57.0,5,3.0,No
+E1682,Arjun Bose,23.0,Male,Operations,Ops Manager,Pune,MBA,09-Apr-2024,,77180,4.0,5.0,1,4.0,No
+E1688,Meera Mehta,59.0, Male,hr,HR Executive,Kolkata,PhD,2019-06-11,03-29-2021,,,44.0,29,3.0,Yes
+E1968,Vikram Verma,37.0,Female,Engineering,Tech Lead,,Bachelors,2017/03/09,2010-01-01,51042,5.0,53.0,5,5.0,Yes
+E1224,Rohan Sharma,,Female,Marketing,Marketing Executive,Kolkata,Masters,19-Jan-2021,02-27-2025,67054,4.0,32.0,17,3.0,Yes
+E1773,Aarav Bose,44.0,Female,HR,HR Manager,Delhi,Masters,2020/10/04,,50021,2.0,40.0,8,5.0,No
+E1286,Ritu Gupta,57.0,Female,Engineering,Senior Engineer,Kolkata,Masters,2016-11-01,2017-08-16,47527,1.0,49.0,1,5.0,Yes
+E1231,Sneha Rao,58.0,Female,Engineering,Software Engineer,Mumbai,MBA,22/06/2021,,,,24.0,18,1.0,No
+E1181,Kavya Chopra,54.0,Male,Marketing,Brand Manager,Mumbai,Masters,2014-11-06,,60778,4.0,69.0,5,3.0,No
+E1008,Pooja Verma,56.0,M,HR,HR Executive,Hyderabad,MBA,2016-01-06,,72319,2.0,29.0,13,1.0,No
+E1850,Rohan Joshi,36.0,FEMALE,Operations,Ops Associate,Bengaluru,Diploma,09-17-2018,,64705,3.0,52.0,25,,No
+E1569,Arjun Nair,55.0,Male,HR,HR Manager,Mumbai,Diploma,28-Apr-2016,,86563,3.0,46.0,27,5.0,No
+E1227,Isha Mehta,46.0,Male,it support,Support Engineer,Chennai,Masters,08-13-2013,,75124,1.0,70.0,9,5.0,No
+E1119,Meera Verma,42.0,Female,Finance,Finance Analyst,Hyderabad,MBA,10-21-2023,,42246,5.0,52.0,4,3.0,No
+E1573,Kavya Das,28.0,Female,IT Support,IT Admin,Chennai,Diploma,20-Feb-2022,2024/05/11,79359,4.0,79.0,17,2.0,Yes
+E1764,Pooja Bose,41.0,Female,Sales,Sales Manager,Pune,Masters,06/06/2021,,9999999,6.0,41.0,17,2.0,No
+E1126,,54.0,male,HR,HR Manager,Mumbai,Masters,2020-06-28,,58258,5.0,24.0,17,1.0,No
+E1078,Neha Nair,21.0,Male,IT Support,IT Admin,Hyderabad,PhD,17-Dec-2018,,18000,3.0,45.0,21,4.0,No
+E1305,Rohan Bose,36.0,Male,Marketing,Marketing Executive,Kolkata,Diploma,20/09/2020,,52443,2.0,13.0,29,2.0,No
+E1820,Vikram Khan,58.0,Female,Marketing,Marketing Executive,Delhi,Bachelors,15-Apr-2013,,33554,4.0,22.0,27,3.0,No
+E1288,Ritu Reddy,28.0,Female,Sales,Sales Executive,Mumbai,Diploma,2018-02-11,,61209,4.0,37.0,28,2.0,No
+E1345,Suresh Chopra,,Male,Operations,Ops Associate,Delhi,Masters,2022-02-16,,,3.0,79.0,16,4.0,No
+E1699,Neha Mehta,52.0,Female,HR,HR Manager,Chennai,Diploma,2018-08-23,,-45000,4.0,15.0,4,4.0,No
+E1081,Anjali Sharma,29.0,FEMALE,Sales,Sales Manager,Bengaluru,Masters,07-16-2021,,81369,4.0,53.0,24,4.0,No
+E1074,Sanjay Khan,58.0,Male,Sales,Sales Executive,Mumbai,PhD,28/04/2023,04/04/2024,75017,,49.0,17,1.0,Yes
+E1390,Arjun Nair,32.0,Male,Finance,Accountant,Pune,Bachelors,18-Jul-2014,,77857,4.0,52.0,27,1.0,No
+E1140,Pooja Singh,,F,Engineering,Senior Engineer,Delhi,Masters,08-30-2022,,74276,1.0,59.0,27,2.0,No
+E1258,Vikram Patel,27.0,Female,Marketing,Marketing Executive,Kolkata,Bachelors,26/02/2016,,80380,4.0,4.0,11,4.0,No
+E1438,Amit Verma,26.0,female,IT Support,Support Engineer,Bengaluru,Masters,2017/08/08,,51390,3.0,43.0,15,2.0,No
+E1333,Kavya Reddy,36.0,Male,Marketing,Marketing Executive,Bangalore,Masters,2013-10-25,,47674,2.0,21.0,21,3.0,No
+E1868,Priya Das,57.0,Male, HR,HR Executive,Chennai,Bachelors,26/05/2016,,108448,3.0,68.0,17,1.0,No
+E1289,Neha Sharma,55.0,Male,Operations,Ops Associate,Mumbai,Bachelors,2022-11-06,,100070,3.0,4.0,8,4.0,No
+E1484,Karan Gupta,48.0,Female,HR,HR Manager,Bangalore,Masters,19/11/2017,,70154,1.0,9.0,19,1.0,No
+E1929,Meera Patel,55.0,Male,HR,HR Executive,Bengaluru,PhD,2012-07-02,,67990,5.0,79.0,6,3.0,No
+E1053,Neha Reddy,21.0,Male,IT Support,Support Engineer,Hyderabad,Bachelors,2022/06/08,,84117,4.0,20.0,23,,No
+E1144,Divya Das,44.0,Female,Sales,Sales Manager,Chennai,MBA,2015/09/07,08-22-2019,53790,,43.0,26,5.0,Yes
+E1067,Sanjay Nair,41.0,Female,Sales,Sales Executive,Delhi,,2022/03/06,,63051,4.0,66.0,13,4.0,No
+E1792,Anjali Patel,37.0,Female,HR,HR Executive,Hyderabad,Diploma,2015-05-10,2016-11-21,74346,3.0,68.0,27,2.0,Yes
+E1309,Pooja Khan,56.0,Male,Marketing,Brand Manager,Bengaluru,,23/11/2023,,89472,4.0,61.0,14,3.0,No
+E1219,Sneha Reddy,45.0,Male, Operations,Ops Associate,Bengaluru,PhD,14-Sep-2021,,64462,5.0,51.0,9,3.0,No
+E1525,Sneha Nair,,Male,Engineering,Tech Lead,Pune,Diploma,2014-06-05,,110638,2.0,31.0,7,5.0,No
+E1991,Arjun Iyer,40.0,female,IT Support,IT Admin,Hyderabad,Diploma,2019-02-04,,59759,2.0,24.0,21,2.0,No
+E1914,,24.0,FEMALE, Finance,Finance Analyst,Hyderabad,Bachelors,04-14-2014,,74652,5.0,54.0,7,4.0,No
+E1444,Divya Nair,50.0,Male,IT Support,Support Engineer,Pune,Masters,01-17-2015,,,4.0,40.0,18,2.0,No
+E1022,Pooja Iyer,44.0,Male,HR,HR Executive,Pune,Bachelors,2019-10-07,,31057,2.0,28.0,10,5.0,No
+E1412,Sneha Verma,27.0,Female,Finance,Finance Analyst,Bengaluru,Masters,18/02/2024,,73227,2.0,1.0,7,4.0,No
+E1450,AMIT PATEL,58.0,Male,HR,HR Executive,Bangalore,PhD,28/02/2024,,Rs. 62598,3.0,58.0,25,1.0,No
+E1093,Suresh Das,23.0,F,Sales ,Sales Manager,Mumbai,,04/12/2013,,20138,4.0,77.0,7,2.0,No
+E1778,Priya Iyer,49.0,Female,Marketing,Brand Manager,,MBA,2019/04/07,,72716,4.0,79.0,11,1.0,No
+E1337,Aarav Gupta,56.0,male,IT Support,Support Engineer,Mumbai,Masters,20/12/2014,,99950,3.0,60.0,10,1.0,No
+E1127,Pooja Mehta,35.0,Female,Finance,Finance Analyst,Kolkata,PhD,23/06/2022,,42224,3.0,27.0,29,5.0,No
+E1049,Vikram Mehta,32.0,Male,HR,HR Manager,Pune,,24-Nov-2016,26-Mar-2022,,4.0,25.0,28,3.0,Yes
+E1783,Anjali Khan,30.0,Male,Engineering,Software Engineer,,PhD,2013-10-06,,41590,3.0,19.0,10,4.0,No
+E1353,Sanjay Verma,,FEMALE,Operations,Ops Associate,Chennai,Bachelors,2014-07-28,,56939,4.0,61.0,2,1.0,No
+E1294,Suresh Das,25.0,Male,HR,HR Manager,Bengaluru,PhD,2017-02-22,2018-01-23,76091,4.0,5.0,8,4.0,Yes
+E1712,Suresh Rao,22.0,Female,HR,HR Executive,Bengaluru,Bachelors,05-Nov-2017,,"₹66,408",2.0,12.0,5,5.0,No
+E1764,POOJA BOSE,41.0,Female,Sales,Sales Manager,Pune,Masters,06/06/2021,,9999999,6.0,41.0,17,2.0,No
+E1237,Divya Bose,25.0,Female,Finance ,Accountant,Chennai,PhD,2021-05-24,,,3.0,38.0,18,4.0,No
+E1741,Sneha Chopra,39.0,Male,Finance,Accountant,,PhD,2012/09/01,,38420,4.0,,1,4.0,No
+E1896,Vikram Joshi,37.0,Female,Operations,Ops Manager,Hyderabad,,2019-09-21,2020-03-24,56524,3.0,27.0,0,1.0,Yes
+E1133,Kavya Sharma,49.0,Female,Sales,Sales Manager,Chennai,,2018/04/01,,36467,3.0,76.0,19,,No
+E1447,Karan Patel,25.0,Male,Engineering,Software Engineer,Mumbai,Masters,07-29-2017,,"72,513",3.0,67.0,4,5.0,No
+E1607,Nikhil Patel,54.0,Male,Sales,Sales Executive,Delhi,Diploma,12-15-2021,,50753,4.0,68.0,10,3.0,No
+E1644,Ritu Gupta,25.0,Female,Engineering,Tech Lead,Bengaluru,PhD,04-18-2019,,42743,9.0,20.0,25,2.0,No
+E1609,Rohan Reddy,44.0,Male,HR,HR Executive,Chennai,Diploma,23/07/2017,,43369,3.0,51.0,9,,No
+E1017,Ritu Chopra,30.0,male,Marketing,Marketing Executive,Chennai,Diploma,2012/06/05,,,3.0,73.0,8,3.0,No
+E1241,Sanjay Singh,44.0,Male,HR,HR Executive,Delhi,Diploma,16/07/2021,,55414,5.0,9.0,8,1.0,No
+E1511,Rohan Reddy,23.0,Male,Operations,Ops Manager,Mumbai,Masters,2022-12-11,,42199,3.0,37.0,16,4.0,No
+E1903,Aarav Nair,48.0,MALE ,Sales,Sales Executive,Delhi,,05-26-2012,12/12/2013,56853,3.0,1.0,19,3.0,Yes
+E1603,Aarav Nair,46.0,Male,Finance,Accountant,Delhi,PhD,31/01/2020,,61351,3.0,42.0,4,3.0,No
+E1153,Sanjay Chopra,30.0,Female ,IT SUPPORT,Support Engineer,Kolkata,PhD,12-Jul-2022,,76716,2.0,27.0,26,1.0,No
+E1577,Sneha Sharma,41.0,Female,IT Support,Support Engineer,Mumbai,Bachelors,01-15-2017,2020-03-30,49124,4.0,8.0,20,,Yes
+E1641,Rohan Reddy,26.0,Female,IT Support,IT Admin,Delhi,,2023-06-17,,70230,2.0,37.0,27,4.0,No
+E1100,Sneha Khan,51.0,Male,Operations,Ops Associate,Delhi,PhD,16/02/2013,,38604,3.0,14.0,16,4.0,No
+E1939,Arjun Bose,56.0,Female ,Finance,Accountant,Mumbai,Diploma,2014-11-03,,83249,5.0,25.0,2,5.0,No
+E1631,Vikram Sharma,35.0,male,HR,HR Manager,Delhi,Diploma,09-Dec-2017,,56642,5.0,47.0,1,3.0,No
+E1865,Karan Mehta,59.0,Female,Operations,Ops Associate,Bengaluru,Diploma,11/10/2012,,95817,5.0,43.0,12,4.0,No
+E1365,Sanjay Singh,25.0,male,Engineering,Tech Lead,Delhi,Diploma,25/07/2023,,,,58.0,5,3.0,No
+E1937,Priya Joshi,53.0,FEMALE,Sales,Sales Manager,Delhi,MBA,2019-04-06,,70850,4.0,54.0,1,5.0,No
+E1499,Ritu Bose,22.0,Female,IT Support,IT Admin,Bangalore,PhD,20-Jul-2020,,28356,1.0,71.0,0,5.0,No
+E1674,Divya Singh,47.0,FEMALE,Sales,Sales Manager,Hyderabad,Masters,09-26-2012,,35409,4.0,35.0,5,1.0,No
+E1863,Priya Verma,46.0,Female,Marketing,Brand Manager,Pune,MBA,2023-12-02,,54757,,,17,2.0,No
+E1035,Rahul Bose,47.0,Female,HR,HR Manager,Hyderabad,Diploma,15-Mar-2020,,Rs. 58924,4.0,75.0,23,2.0,No
+E1129,Rohan Reddy,44.0,Female,Operations,Ops Manager,Kolkata,Diploma,21-Apr-2012,,70968,3.0,74.0,4,3.0,No
+E1330,Divya Reddy,55.0,Female,Finance,Finance Analyst,Pune,PhD,2014/10/07,,56744,2.0,7.0,28,5.0,No
+E1692,Vikram Khan,43.0,Male,Engineering,Tech Lead,Pune,PhD,2013/10/06,,"46,664",1.0,23.0,7,3.0,No
+E1266,Arjun Nair,35.0,Female,Finance,Finance Analyst,Mumbai,,10-24-2012,,32472,4.0,0.0,23,4.0,No
+E1190,Aarav Nair,21.0,Female,Engineering,Software Engineer,Delhi,PhD,13/08/2017,,98101 INR,3.0,64.0,21,5.0,No
+E1857,Nikhil Chopra,58.0,Male, Finance,Finance Analyst,Mumbai,Masters,02-14-2016,,74282,4.0,8.0,2,1.0,No
+E1125,Isha Rao,55.0,Male,HR,HR Executive,Bengaluru,Diploma,02-28-2021,24-Mar-2024,67700,3.0,27.0,15,4.0,Yes
+E1480,Sanjay Verma,27.0,Female ,Finance,Accountant,Delhi,PhD,20-Oct-2017,,"₹41,120",5.0,61.0,13,2.0,No
+E1267,Neha Iyer,27.0,Female,Finance,Accountant,Mumbai,MBA,02/08/2021,,57180,3.0,66.0,14,5.0,No
+E1250,Anjali Rao,,FEMALE,Operations,Ops Associate,Mumbai,Masters,2021-03-23,,36955,4.0,64.0,8,1.0,No
+E1744,Vikram Singh,47.0,Male,it support,IT Admin,Pune,Bachelors,10-28-2022,,76513,3.0,73.0,5,,No
+E1875,Rohan Das,25.0,Female,HR,HR Manager,Mumbai,PhD,2018-09-23,21/03/2023,63954,3.0,65.0,25,3.0,Yes
+E1213,Sneha Mehta,36.0,male, Sales,Sales Manager,Kolkata,Diploma,23-Sep-2017,19/01/2023,,2.0,67.0,29,1.0,Yes
+E1605,Ritu Patel,47.0,Male,HR,HR Executive,Mumbai,Diploma,2021-05-21,,48292,3.0,46.0,28,3.0,No
+E1203,Priya Nair,32.0,Male,it support,IT Admin,Pune,PhD,2021/02/11,,29287,3.0,8.0,22,1.0,No
+E1167,Anjali Reddy,56.0,MALE ,Marketing,Marketing Executive,Chennai,PhD,2012/04/02,,63162,2.0,65.0,0,1.0,No
+E1831,Suresh Gupta,44.0,F,HR,HR Manager,Pune,Masters,10/09/2019,,115993,3.0,38.0,16,3.0,No
+E1410,Suresh Iyer,47.0,Female,Finance,Accountant,Mumbai,MBA,01-30-2017,18-Jun-2019,41986,3.0,59.0,15,1.0,Yes
+E1905,Neha Khan,26.0,Female,Engg,Software Engineer,Hyderabad,Masters,09-20-2021,,82153,5.0,44.0,28,4.0,No
+E1362,Sanjay Singh,51.0,Female,Engg,Senior Engineer,Hyderabad,MBA,16-Nov-2019,21/05/2022,83510,5.0,49.0,25,2.0,Yes
+E1544,Ritu Nair,53.0,Male,Engineering,Tech Lead,Hyderabad,MBA,17-Sep-2023,2026-07-22,49298,2.0,47.0,28,,Yes
+E1821,Amit Mehta,34.0,Female,Engineering,Software Engineer,Delhi,Bachelors,2014-10-14,,,5.0,41.0,15,1.0,No
+E1063,Kavya Rao,46.0,female, Engineering,Senior Engineer,Hyderabad,PhD,01-27-2015,,67716,1.0,45.0,0,2.0,No
+E1975,Karan Khan,31.0,Male,IT Support ,IT Admin,Delhi,Diploma,04-27-2013,2013-08-06,85618,3.0,1.0,14,2.0,Yes
+E1065,Amit Verma,47.0,male,Operations,Ops Manager,Delhi,Masters,05-24-2023,,78548,5.0,7.0,7,5.0,No
+E1966,Isha Mehta,44.0,Female,Sales,Sales Executive,Chennai,,12-30-2023,,70382,,52.0,7,2.0,No
+E1265,Anjali Chopra,41.0,female,Finance,Finance Analyst,Delhi,Masters,18/08/2013,,33590,3.0,51.0,20,5.0,No
+E1468,Meera Sharma,22.0,F,Sales,Sales Executive,Kolkata,Masters,2020-02-01,2010-01-01,54406,4.0,64.0,18,3.0,Yes
+E1349,Sanjay Joshi,47.0,Female,Sales,Sales Manager,Kolkata,Masters,09-Sep-2015,,,3.0,76.0,8,2.0,No
+E1207,Amit Verma,34.0,Female, Operations,Ops Associate,Pune,PhD,2021-03-15,,70588,3.0,26.0,7,2.0,No
+E1160,Rahul Sharma,54.0,Female,Marketing,Marketing Executive,Hyderabad,PhD,17/08/2012,,58860,2.0,8.0,26,4.0,No
+E1580,Ritu Chopra,38.0,Male,HR,HR Manager,Delhi,Diploma,12-26-2018,,52155,3.0,24.0,17,2.0,No
+E1019,Rahul Mehta,52.0,Male,HR,HR Executive,Kolkata,MBA,23-Feb-2017,,46761,,8.0,2,4.0,No
+E1108,Sanjay Nair,43.0,Female,SALES,Sales Manager,Kolkata,Diploma,2019-12-25,,72383,4.0,,10,3.0,No
+E1437,Nikhil Sharma,31.0,F,Sales,Sales Executive,Hyderabad,MBA,29-Sep-2013,,45312,1.0,12.0,16,2.0,No
+E1379,Ritu Gupta,36.0,Female,Marketing,Marketing Executive,Kolkata,PhD,19/10/2021,2023-04-02,37440,4.0,2.0,3,,Yes
+E1025,,25.0,Female,Operations ,Ops Associate,Delhi,Masters,02-13-2023,,25453,3.0,36.0,24,3.0,No
+E1393,Divya Mehta,42.0,Male,Engineering,Tech Lead,Hyderabad,Diploma,2020-04-24,,38856,3.0,54.0,1,3.0,No
+E1298,Amit Verma,43.0,Female,IT Support,Support Engineer,Delhi,Masters,20-Sep-2013,,22440,2.0,15.0,15,5.0,No
+E1881,Sanjay Joshi,48.0,Male,Sales,Sales Manager,Chennai,PhD,02-13-2021,,47638,3.0,16.0,3,1.0,No
+E1384,Divya Singh,25.0,Female ,FINANCE,Accountant,Kolkata,MBA,04-23-2014,,,5.0,7.0,2,1.0,No
+E1405,Pooja Singh,45.0,Male,FINANCE,Finance Analyst,Kolkata,MBA,2015-03-28,,Rs. 73287,5.0,46.0,3,3.0,No
+E1440,Karan Khan,25.0,Male,Finance,Accountant,Mumbai,PhD,11/05/2021,,64345,3.0,26.0,13,2.0,No
+E1588,Meera Rao,34.0,Female,IT Support,Support Engineer,,,31/10/2014,,65824,5.0,13.0,2,2.0,No
+E1033,Ritu Chopra,33.0,Male,HR,HR Executive,Kolkata,Masters,2015-04-16,2020-07-09,51692,3.0,22.0,0,2.0,Yes
+E1091,Anjali Khan,22.0,Female,Operations,Ops Manager,Hyderabad,PhD,19/01/2023,,Rs. 45906,2.0,68.0,23,5.0,No
+E1307,Karan Khan,25.0,Female,Finance,Accountant,Pune,PhD,20-Apr-2020,30/01/2025,29704,5.0,56.0,18,5.0,Yes
+E1331,Meera Rao,28.0,female, Finance,Accountant,Bengaluru,MBA,25/11/2013,,68999,3.0,15.0,26,4.0,Yes
+E1323,Ritu Nair,44.0,Male,Engineering,Software Engineer,Bangalore,Masters,15-Jan-2021,,88774,4.0,48.0,1,3.0,No
+E1048,Anjali Khan,49.0,FEMALE,Operations,Ops Manager,Pune,Bachelors,14/01/2013,,60612,2.0,45.0,27,1.0,No
+E1400,Neha Patel,21.0,FEMALE,Operations,Ops Associate,Kolkata,PhD,03-26-2019,,65476,,43.0,-10,4.0,No
+E1174,Kavya Nair,21.0,Male,Operations,Ops Manager,Bengaluru,PhD,21/09/2016,,48876,4.0,67.0,21,2.0,No
+E1606,Ritu Verma,42.0,Female,Marketing,Marketing Executive,Chennai,MBA,30-Sep-2016,,34711,4.0,66.0,6,5.0,No
+E1785,Anjali Bose,35.0,Female,Finance,Accountant,Delhi,Masters,2020-07-22,09-Feb-2023,67038,3.0,22.0,28,3.0,Yes
+E1803,,50.0,Male,Engineering,Software Engineer,Delhi,MBA,2017-04-19,,22945,3.0,70.0,29,,No
+E1891,Suresh Mehta,43.0,Male,Engineering,Senior Engineer,Kolkata,Masters,13/08/2012,2016-09-01,57739,3.0,73.0,18,5.0,Yes
+E1809,Pooja Khan,42.0,Female,Sales,Sales Executive,Bengaluru,PhD,25-Jan-2015,,58193,5.0,56.0,6,5.0,No
+E1710,Priya Chopra,27.0,Male,Sales,Sales Executive,Delhi,PhD,2019-04-30,,Rs. 80495,4.0,51.0,16,5.0,No
+E1419,Neha Nair,49.0,Female,IT Support,Support Engineer,Delhi,PhD,06-Oct-2014,,88442,4.0,,10,1.0,No
+E1478,Karan Iyer,23.0,Male,Finance,Finance Analyst,Bengaluru,Bachelors,08-19-2015,03-24-2017,,,53.0,7,,Yes
+E1650,Neha Singh,26.0,Male,HR,HR Executive,Chennai,,08/06/2023,,76014,3.0,24.0,1,3.0,No
+E1988,Meera Nair,54.0,male,HR,HR Executive,Mumbai,Bachelors,25-Nov-2013,,33115,1.0,61.0,11,,Yes
+E1762,Sanjay Joshi,44.0,Male,Sales,Sales Executive,Chennai,,05-24-2018,27/08/2023,27898,5.0,56.0,13,5.0,Yes
+E1852,Anjali Sharma,53.0,F,IT Support ,IT Admin,Mumbai,PhD,03-16-2021,,57239,5.0,52.0,15,4.0,No
+E1044,Pooja Das,55.0,Male,Finance,Finance Analyst,Chennai,Bachelors,13-Nov-2020,,88107,3.0,79.0,23,2.0,No
+E1334,Neha Nair,48.0,FEMALE,Finance,Finance Analyst,Kolkata,PhD,20/03/2022,,52927,3.0,19.0,23,3.0,No
+E1347,Priya Patel,36.0,female,Marketing ,Marketing Executive,Delhi,,2021-06-06,,32481,4.0,53.0,5,4.0,No
+E1923,Karan Patel,42.0,F,Operations,Ops Associate,Pune,Bachelors,2022-05-20,10-15-2022,33441,,37.0,17,5.0,Yes
+E1235,Pooja Singh,52.0,Male,IT Support,IT Admin,Bangalore,Bachelors,15-Oct-2019,,42815,5.0,,28,5.0,No
+E1747,Amit Joshi,22.0,Male,Engineering,Software Engineer,Chennai,PhD,2012-07-30,,34362,,11.0,10,1.0,No
+E1192,Rohan Chopra,,Female,Finance,Finance Analyst,Pune,PhD,2016-09-27,02-15-2019,"₹52,763",3.0,48.0,2,1.0,Yes
+E1750,Divya Patel,32.0,Male,IT Support,Support Engineer,Chennai,Bachelors,21/08/2021,,54438,1.0,,2,4.0,No
+E1128,Ritu Patel,45.0,Female,Finance,Accountant,Pune,Diploma,2019-10-01,,44689,3.0,25.0,5,2.0,No
+E1319,Priya Patel,46.0,F, Marketing,Marketing Executive,Kolkata,Diploma,04-15-2014,,41771 INR,3.0,64.0,6,4.0,No
+E1941,Arjun Singh,40.0,MALE ,Operations,Ops Manager,Mumbai,Masters,2021-10-21,,72815,2.0,1.0,3,4.0,No
+E1690,Pooja Nair,40.0, Male,Engineering,Software Engineer,Pune,,16/06/2012,,75167,3.0,65.0,14,5.0,No
+E1134,Vikram Nair,,Male,Finance,Accountant,Pune,Diploma,13/12/2023,,Rs. 64980,4.0,78.0,29,4.0,No
+E1353,SANJAY VERMA,,FEMALE,Operations,Ops Associate,Chennai,Bachelors,2014-07-28,,56939,4.0,61.0,2,1.0,No
+E1779,,50.0,F,IT Support,IT Admin,Pune,Bachelors,2017-12-18,,68954,4.0,62.0,1,2.0,No
+E1315,Kavya Mehta,35.0,Female ,Operations,Ops Associate,Delhi,PhD,2019-01-02,,73034,4.0,72.0,23,2.0,No
+E1954,Meera Verma,50.0,Female,Engineering,Senior Engineer,Delhi,PhD,11-Jun-2017,,69021,4.0,54.0,23,4.0,No
+E1657,Sanjay Das,33.0,Male, Sales,Sales Manager,Delhi,PhD,26/02/2014,,62275,3.0,67.0,25,1.0,No
+E1431,Suresh Joshi,57.0,Male,Engineering,Senior Engineer,Hyderabad,Diploma,26-Aug-2014,,59334,4.0,68.0,23,2.0,No
+E1430,Aarav Singh,29.0,female,Operations,Ops Manager,Pune,Bachelors,08-23-2016,,51928,5.0,41.0,22,1.0,No
+E1994,Pooja Bose,59.0,Male,Marketing,Brand Manager,Hyderabad,Masters,05/03/2021,,67786,4.0,5.0,15,3.0,No
+E1314,Neha Chopra,22.0,Male,Finance,Accountant,Bengaluru,PhD,08-Dec-2018,,55918,2.0,11.0,5,1.0,No
+E1633,Meera Chopra,47.0,Female ,Finance,Accountant,Delhi,PhD,16-Nov-2013,,79519,,65.0,7,2.0,No
+E1576,Suresh Joshi,36.0,Female,Marketing,Brand Manager,Kolkata,PhD,10-Jan-2022,,43545,5.0,59.0,6,2.0,No
+E1029,Sneha Verma,47.0,FEMALE,IT Support,IT Admin,Hyderabad,PhD,12-Oct-2013,,36224,2.0,8.0,8,5.0,No
+E1765,Suresh Mehta,40.0,Male,Sales,Sales Executive,Bangalore,Diploma,06/11/2021,,52531,2.0,74.0,4,2.0,No
+E1158,Ritu Patel,57.0,Female,HR,HR Manager,Bangalore,Diploma,2012-06-10,,43465,1.0,76.0,1,2.0,No
+E1491,Suresh Iyer,48.0,Male,IT Support,IT Admin,Kolkata,Diploma,09-21-2012,,75807,5.0,34.0,24,,No
+E1547,Sneha Chopra,29.0,Male,Engineering,Software Engineer,Kolkata,MBA,2012/04/04,,45944,3.0,28.0,4,2.0,No
+E1689,Rohan Verma,34.0,Female,Marketing,Marketing Executive,Mumbai,,09-May-2020,,75623,3.0,3.0,20,1.0,No
+E1132,Amit Chopra,32.0,MALE ,Finance ,Accountant,Pune,PhD,17/11/2020,,54124,4.0,77.0,2,1.0,No
+E1768,Kavya Gupta,52.0,Female,it support,IT Admin,Chennai,MBA,04-18-2019,,41136,4.0,12.0,21,,No
+E1332,Neha Khan,48.0,Male,Finance,Accountant,Bengaluru,Diploma,05-15-2021,2022-07-02,Rs. 43810,,63.0,14,5.0,Yes
+E1619,Pooja Patel,50.0,Female,it support,Support Engineer,Hyderabad,MBA,2012-12-05,,60216,3.0,22.0,12,2.0,No
+E1027,Neha Verma,33.0,Male,Operations,Ops Manager,Mumbai,Diploma,28/04/2017,,92035,4.0,50.0,18,1.0,No
+E1429,Rahul Patel,57.0,Female,Marketing,Marketing Executive,Chennai,MBA,2015-11-05,,39655 INR,3.0,77.0,29,1.0,No
+E1638,Isha Mehta,,Male, Operations,Ops Manager,Pune,PhD,02-Feb-2021,2023-01-07,22099,,6.0,4,5.0,Yes
+E1562,Aarav Chopra,38.0,M,HR,HR Manager,Pune,Diploma,06-19-2014,,70843,4.0,50.0,26,4.0,No
+E1902,Arjun Sharma,45.0,Male,Engineering,Tech Lead,Mumbai,Diploma,2018-06-15,,43517,3.0,22.0,4,,No
+E1856,Arjun Singh,49.0,male, Operations,Ops Manager,Kolkata,Masters,19/12/2015,04-22-2017,60206,3.0,7.0,3,3.0,Yes
+E1974,Neha Mehta,41.0, Male,IT Support,Support Engineer,Kolkata,Diploma,06-Jun-2021,,54333,4.0,16.0,29,4.0,No
+E1396,Isha Joshi,40.0,Female,Operations,Ops Associate,Pune,Masters,2018-08-29,,82390 INR,5.0,74.0,14,5.0,No
+E1536,Meera Singh,29.0,male,Engineering,Software Engineer,Kolkata,PhD,03-30-2014,,31172,4.0,30.0,17,5.0,No
+E1676,Kavya Chopra,39.0,female,IT Support,Support Engineer,Delhi,Masters,07-23-2017,,42203,4.0,50.0,24,2.0,No
+E1946,Divya Gupta,42.0,Female,OPERATIONS,Ops Associate,Bangalore,MBA,04-24-2021,,65836,5.0,79.0,22,3.0,No
+E1566,Sneha Sharma,52.0,Male,Marketing,Brand Manager,,PhD,26-Jul-2019,,69995,3.0,,9,5.0,No
+E1705,Vikram Sharma,39.0,F,Engineering,Senior Engineer,Mumbai,Diploma,01/11/2022,2024-08-28,24774,3.0,33.0,8,5.0,Yes
+E1306,Ritu Patel,51.0,Male,Marketing,Brand Manager,Kolkata,Diploma,10-29-2015,,67538,5.0,15.0,5,1.0,No
+E1479,Sanjay Nair,31.0,Female,Operations,Ops Associate,Hyderabad,PhD,2015/03/10,2016-05-28,43810,4.0,25.0,14,3.0,Yes
+E1932,Amit Nair,59.0,Female ,Finance,Finance Analyst,Bengaluru,,05-Apr-2019,,43818,,42.0,7,4.0,No
+E1655,Nikhil Sharma,48.0,male,Finance,Accountant,Pune,MBA,18-Oct-2022,,"83,385",2.0,46.0,9,3.0,No
+E1879,Divya Singh,42.0,FEMALE,HR,HR Manager,Mumbai,Bachelors,2014-03-17,,43422,4.0,25.0,25,1.0,No
+E1521,Meera Bose,59.0,Female,Operations,Ops Manager,Kolkata,Masters,05/06/2014,,5000000,2.0,40.0,3,2.0,No
+E1418,Nikhil Iyer,,Female,Sales,Sales Manager,,Bachelors,25/09/2022,,74596,3.0,61.0,10,,No
+E1794,Kavya Chopra,55.0,Male,IT Support,IT Admin,Hyderabad,Masters,19/02/2017,28/11/2020,47832,3.0,73.0,27,3.0,Yes
+E1056,Nikhil Gupta,38.0,Female,IT Support,Support Engineer,Mumbai,MBA,05-18-2015,,102584,3.0,,22,5.0,No
+E1052,Kavya Sharma,28.0,Male,IT Support,IT Admin,Kolkata,PhD,06-May-2019,,54252,3.0,74.0,19,4.0,No
+E1612,Suresh Das,50.0,Female,Operations,Ops Manager,Hyderabad,Masters,06-25-2015,,36048,5.0,47.0,22,2.0,No
+E1924,Suresh Chopra,55.0,Male,Operations,Ops Associate,Bengaluru,,2020-12-23,,66083,4.0,74.0,20,4.0,No
+E1531,Kavya Nair,21.0,Female,Operations,Ops Associate,Mumbai,Diploma,2013-12-22,,66175,3.0,,25,3.0,No
+E1142,Meera Bose,41.0,Male, Marketing,Marketing Executive,Hyderabad,MBA,05-May-2020,,49330,4.0,2.0,18,4.0,No
+E1781,Suresh Bose,55.0,Male,HR,HR Manager,Hyderabad,MBA,17-Sep-2022,2010-01-01,,3.0,54.0,8,2.0,Yes
+E1255,Priya Chopra,37.0,Male,Finance,Accountant,Bengaluru,Masters,21-Feb-2013,,85768,,31.0,9,4.0,No
+E1517,Sneha Nair,44.0,Male,Marketing,Brand Manager,Bengaluru,MBA,11/08/2014,,63389,4.0,77.0,25,1.0,No
+E1413,Vikram Joshi,31.0,MALE ,Finance,Accountant,Pune,Diploma,2022-12-27,,73442,2.0,73.0,17,5.0,No
+E1357,Isha Das,59.0,Female,Engineering,Senior Engineer,Mumbai,MBA,2015-01-11,,58901,2.0,58.0,12,3.0,No
+E1247,Pooja Khan,47.0,Female,Sales,Sales Executive,Mumbai,Masters,2013/03/04,,79473,3.0,,8,3.0,No
+E1291,Meera Nair,58.0,Male,Finance,Finance Analyst,Bangalore,MBA,11/12/2012,,46771,,74.0,17,5.0,No
+E1032,Neha Chopra,40.0,Male,Sales,Sales Manager,Kolkata,Diploma,2020/04/08,,68288,3.0,43.0,14,5.0,No
+E1501,Sanjay Sharma,38.0,Female,Sales,Sales Manager,Chennai,Masters,09-30-2022,,36350,3.0,44.0,12,2.0,No
+E1280,Sneha Iyer,35.0,Male,hr,HR Manager,Bengaluru,PhD,20-Oct-2019,,23846,-1.0,74.0,23,2.0,No
+E1476,Neha Joshi,27.0,Male,IT Support,IT Admin,Delhi,MBA,31-Mar-2015,,,3.0,74.0,11,4.0,No
+E1900,Sneha Rao,41.0,Male,ENGINEERING,Tech Lead,Kolkata,PhD,01-29-2015,22/11/2017,,3.0,57.0,17,1.0,Yes
+E1560,Rohan Nair,54.0,FEMALE,Finance,Finance Analyst,Mumbai,PhD,11-13-2021,,55724 INR,4.0,28.0,2,4.0,No
+E1304,Karan Rao,57.0,Male,Finance ,Accountant,Pune,PhD,14-Apr-2022,,52475,5.0,12.0,26,3.0,No
+E1590,Divya Iyer,41.0,Male, Marketing,Brand Manager,Bangalore,MBA,03-14-2018,,65363 INR,3.0,79.0,15,3.0,No
+E1330,Divya Reddy,55.0,Female,Finance,Finance Analyst,Pune,PhD,2014/10/07,,56744,2.0,7.0,28,5.0,No
+E1992,Ritu Mehta,54.0,Male,Engineering,Software Engineer,Hyderabad,Bachelors,20-May-2017,,65958,4.0,73.0,2,5.0,No
+E1978,Sneha Rao,36.0,Female,Marketing,Marketing Executive,Hyderabad,Bachelors,24/04/2014,,85400,3.0,60.0,23,3.0,No
+E1274,Arjun Patel,58.0,male,IT Support ,IT Admin,,MBA,02-Jul-2022,,85811,3.0,60.0,4,5.0,No
+E1456,Sanjay Nair,49.0,Male,Marketing,Brand Manager,Chennai,PhD,2016-03-21,,"₹35,505",,,28,2.0,No
+E1467,Meera Sharma,24.0,MALE ,Marketing ,Marketing Executive,Delhi,Diploma,2018-01-26,,90869,4.0,2.0,2,2.0,No
+E1889,Rohan Chopra,47.0,Male,Sales,Sales Executive,Hyderabad,Diploma,2016-02-12,,53849,3.0,47.0,19,3.0,No
+E1601,Rohan Rao,47.0,male,Operations,Ops Associate,Bangalore,Diploma,02-Feb-2013,,"₹68,006",5.0,22.0,4,2.0,No
+E1354,Sanjay Khan,34.0,M,HR,HR Manager,Bangalore,MBA,13/11/2016,,18000,2.0,59.0,5,1.0,No
+E1990,Pooja Das,46.0,Male,Operations,Ops Associate,Chennai,Diploma,10/12/2018,,58932,1.0,50.0,16,5.0,No
+E1073,Neha Reddy,27.0,Female,HR ,HR Manager,Pune,Bachelors,20/07/2015,,36433,4.0,58.0,15,5.0,No
+E1581,Pooja Khan,25.0,Male,IT Support,IT Admin,Hyderabad,PhD,04/03/2018,,44575,4.0,37.0,1,2.0,No
+E1220,Kavya Verma,38.0,Male, Marketing,Brand Manager,Bengaluru,Bachelors,11-Dec-2020,2024-12-14,51753,3.0,5.0,14,4.0,Yes
+E1455,Amit Verma,54.0,Male,IT Support,IT Admin,Mumbai,Masters,2016-06-13,2017-03-22,73208,3.0,3.0,27,3.0,Yes
+E1054,Karan Chopra,34.0,F,IT Support,IT Admin,Bengaluru,Masters,12-Nov-2014,,38751,4.0,42.0,22,4.0,No
+E1551,Meera Rao,27.0,Female ,Engineering,Tech Lead,Kolkata,Masters,2019-03-20,,59283,1.0,62.0,24,3.0,No
+E1894,Isha Gupta,55.0,male,HR,HR Executive,Hyderabad,Bachelors,10-31-2021,2025/03/11,63927,5.0,48.0,4,1.0,Yes
+E1313,Ritu Patel,35.0,FEMALE,FINANCE,Accountant,Delhi,,30/01/2022,21-Jun-2023,71510,5.0,41.0,1,2.0,Yes
+E1214,Vikram Patel,52.0,Male,Sales,Sales Executive,Chennai,PhD,01-30-2022,,25530,2.0,59.0,24,5.0,No
+E1887,,47.0,Male,Finance,Accountant,Chennai,Masters,25-Nov-2012,,,4.0,14.0,17,5.0,No
+E1969,Meera Rao,27.0,Female ,HR,HR Executive,Delhi,,2013-11-11,03-18-2017,"₹48,072",5.0,71.0,7,1.0,Yes
+E1958,Arjun Bose,58.0,Male,HR,HR Manager,Delhi,Bachelors,08-Aug-2023,,64918,1.0,42.0,20,3.0,No
+E1952,Ritu Nair,49.0,Male,IT Support,IT Admin,Kolkata,Diploma,25-Feb-2022,,"₹45,717",3.0,,22,2.0,No
+E1910,Isha Bose,5.0,Male,Sales,Sales Executive,Mumbai,PhD,24/11/2022,,,3.0,14.0,200,5.0,No
+E1376,Nikhil Nair,52.0,Female,Finance,Finance Analyst,Mumbai,,16-Apr-2016,,64958,3.0,,12,5.0,No
+E1926,Nikhil Chopra,59.0,Male,Finance,Finance Analyst,Chennai,Diploma,31-Mar-2018,,42345,4.0,56.0,25,1.0,No
+E1454,,34.0,Male, Marketing,Marketing Executive,Chennai,PhD,29-Mar-2018,,73200 INR,4.0,36.0,13,4.0,No
+E1630,Vikram Das,25.0,Male,hr,HR Executive,Chennai,Diploma,05/03/2017,,71086,2.0,30.0,12,5.0,No
+E1957,Divya Mehta,46.0,Male,Operations,Ops Manager,Delhi,Diploma,07-28-2016,,"₹18,000",2.0,4.0,18,2.0,No
+E1984,Anjali Verma,46.0,Female,HR,HR Executive,Bangalore,Masters,2012/04/01,,67559,3.0,73.0,1,1.0,No
+E1535,Isha Mehta,59.0,Female,finance,Finance Analyst,Chennai,Masters,01-Jul-2018,,49285,2.0,,11,3.0,No
+E1704,Pooja Rao,25.0,Female,Sales,Sales Manager,Hyderabad,Bachelors,17-Aug-2013,,81284,3.0,22.0,24,4.0,No
+E1920,Isha Mehta,38.0,Male,IT Support,Support Engineer,Pune,MBA,13/11/2017,,99888,3.0,40.0,13,5.0,No
+E1589,Anjali Mehta,30.0,Male,Marketing,Marketing Executive,Hyderabad,Diploma,15/09/2015,,63250,4.0,76.0,6,2.0,No
+E1668,Suresh Chopra,44.0,Female,Finance,Finance Analyst,Delhi,Diploma,28/01/2013,,54592,3.0,17.0,3,2.0,No
+E1545,Rohan Bose,41.0,Male,Sales,Sales Manager,Delhi,Bachelors,2023-07-18,01-31-2024,61791,0.0,54.0,12,5.0,Yes
+E1182,Pooja Bose,36.0,F,Engineering,Senior Engineer,Mumbai,,21-Jun-2018,,67585,4.0,61.0,17,2.0,No
+E1408,Rahul Verma,59.0,Female,HR,HR Executive,Mumbai,PhD,13/07/2017,,55470,,76.0,8,1.0,No
+E1031,Neha Iyer,37.0,MALE ,IT Support,IT Admin,Delhi,PhD,23/10/2023,,66270,2.0,38.0,8,3.0,No
+E1911,Karan Das,25.0,Female,IT Support,IT Admin,Bangalore,Bachelors,10/06/2022,,"85,529",4.0,,22,2.0,No
+E1411,Kavya Khan,41.0,Male,IT Support,IT Admin,Mumbai,Masters,19-Apr-2017,2018-07-13,33794,3.0,68.0,3,4.0,Yes
+E1512,Karan Chopra,32.0, Male,IT Support,Support Engineer,Chennai,Masters,02/04/2017,,98707,3.0,63.0,26,5.0,No
+E1895,Rohan Khan,39.0,Female,HR,HR Manager,Chennai,PhD,05-23-2018,06/11/2022,45508,5.0,51.0,21,4.0,Yes
+E1646,Pooja Das,31.0,Female ,marketing,Brand Manager,Chennai,Masters,30/07/2013,,,4.0,74.0,5,4.0,No
+E1737,Vikram Reddy,57.0,Female,Finance,Accountant,Delhi,MBA,2022-08-20,,75477,2.0,6.0,20,,No
+E1549,Anjali Singh,56.0,Female,HR,HR Manager,Pune,MBA,2023/11/11,,71683,4.0,20.0,18,,No
+E1351,Amit Das,51.0,Female,Sales,Sales Manager,Mumbai,MBA,07-22-2021,,66830,3.0,59.0,25,5.0,No
+E1755,Isha Reddy,57.0,Male,Sales,Sales Manager,Chennai,Bachelors,17-Feb-2014,,76498,3.0,27.0,21,1.0,No
+E1844,Kavya Chopra,53.0,Female,Sales,Sales Manager,Pune,Masters,03-Oct-2013,,,3.0,53.0,25,5.0,No
+E1523,Ritu Rao,52.0,Male, Operations,Ops Manager,Chennai,Bachelors,10-20-2016,,18000,3.0,59.0,8,,No
+E1677,Anjali Gupta,31.0,Female,Finance,Accountant,Kolkata,Diploma,2024-04-16,,69706,3.0,64.0,9,4.0,No
+E1210,Amit Chopra,25.0,Male, Engineering,Tech Lead,Chennai,Diploma,06/06/2016,,68966,3.0,66.0,28,1.0,No
+E1233,Arjun Sharma,48.0,Female,IT Support ,Support Engineer,Mumbai,Masters,08-23-2018,24-Dec-2020,79722,3.0,70.0,5,5.0,Yes
+E1175,Sneha Singh,53.0,Female,Finance,Finance Analyst,Chennai,,05-Feb-2021,,65104,,25.0,7,1.0,No
+E1465,Anjali Patel,22.0,MALE ,Engineering,Tech Lead,Bangalore,MBA,16-Nov-2015,,Rs. 63902,4.0,61.0,14,5.0,No
+E1526,Karan Mehta,,Male,Marketing,Brand Manager,Pune,MBA,02/07/2018,2019-06-18,75778,2.0,7.0,5,4.0,Yes
+E1702,Ritu Sharma,26.0,Male,HR,HR Executive,Bengaluru,MBA,2014/01/09,08/05/2014,70933,3.0,19.0,10,4.0,Yes
+E1805,Arjun Bose,49.0,Female,Finance,Finance Analyst,Kolkata,PhD,2017-05-29,2022-04-07,81041,4.0,76.0,29,3.0,Yes
+E1568,Amit Verma,32.0,Female,IT Support,Support Engineer,Chennai,Diploma,2018/02/02,,88700,4.0,15.0,27,5.0,No
+E1642,Aarav Das,28.0,Male,Operations,Ops Associate,Hyderabad,Masters,19/05/2018,,68432,1.0,26.0,9,2.0,No
+E1698,Neha Patel,44.0,Female,Marketing,Brand Manager,Delhi,MBA,15-May-2016,,65103,3.0,1.0,25,2.0,No
+E1899,Nikhil Verma,22.0,Female,Sales ,Sales Executive,Hyderabad,Masters,22-Feb-2015,14/09/2015,49167,,6.0,12,5.0,Yes
+E1116,Arjun Verma,38.0,Male, Marketing,Brand Manager,Chennai,MBA,2024/04/06,,48808,4.0,61.0,4,4.0,No
+E1649,Rohan Chopra,58.0,Male,Operations,Ops Manager,Pune,PhD,16-Feb-2018,2018-09-09,64485,4.0,43.0,18,4.0,Yes
+E1751,Vikram Chopra,38.0,Female,Sales,Sales Executive,Bengaluru,Bachelors,2015/03/04,,46621,1.0,30.0,8,4.0,No
+E1122,Sanjay Chopra,30.0,Male,Engineering,Tech Lead,Kolkata,Diploma,2012-07-19,06/02/2016,72749,3.0,79.0,17,4.0,Yes
+E1611,Amit Nair,48.0,female,HR,HR Manager,Pune,MBA,24/07/2014,,67829,1.0,38.0,16,3.0,No
+E1835,Vikram Bose,23.0,MALE ,HR ,HR Executive,Chennai,Masters,2014-11-29,,75187,3.0,22.0,28,2.0,No
+E1532,Aarav Bose,22.0,Female,Sales,Sales Executive,Mumbai,Bachelors,09-18-2012,,56334,3.0,60.0,17,2.0,No
+E1799,Pooja Iyer,27.0, Male,Marketing,Marketing Executive,Mumbai,PhD,07/01/2012,,48577,3.0,7.0,5,4.0,No
+E1734,Arjun Nair,39.0,Female,Operations,Ops Associate,Chennai,Bachelors,03/09/2022,,69692,3.0,73.0,16,4.0,No
+E1218,Rahul Sharma,55.0,Female, IT Support,IT Admin,Pune,Bachelors,18/06/2015,,78487,2.0,4.0,13,1.0,No
+E1146,Pooja Khan,59.0,Female,Marketing ,Marketing Executive,Kolkata,PhD,2018-07-29,,63439,3.0,42.0,4,1.0,No
+E1285,Meera Singh,44.0,Female,Operations,Ops Manager,Pune,MBA,27-Mar-2014,,71871,2.0,52.0,28,5.0,No
+E1148,Neha Joshi,29.0,MALE ,Marketing,Brand Manager,Chennai,Masters,2023/04/11,,56516,3.0,39.0,2,1.0,No
+E1455,AMIT VERMA,54.0,Male,IT Support,IT Admin,Mumbai,Masters,2016-06-13,2017-03-22,73208,3.0,3.0,27,3.0,Yes
+E1756,Rahul Joshi,200.0,Female,HR,HR Executive,Mumbai,MBA,04-30-2022,,74193,4.0,45.0,6,4.0,No
+E1791,Priya Patel,38.0,Male,HR,HR Manager,Bengaluru,Bachelors,2014/03/05,,-1,3.0,4.0,7,2.0,No
+E1066,Neha Nair,43.0,MALE ,Sales,Sales Manager,,Diploma,14-Dec-2015,22/05/2020,"₹61,049",4.0,62.0,22,1.0,Yes
+E1262,Vikram Singh,35.0,female,Sales,Sales Manager,Hyderabad,Masters,15-Oct-2018,,96034,1.0,66.0,15,1.0,No
+E1272,,37.0,FEMALE,Engineering,Software Engineer,Delhi,Diploma,2019/07/10,,56280,5.0,16.0,20,1.0,No
+E1684,Rohan Verma,32.0,Male,Marketing,Brand Manager,,MBA,05-17-2019,,80960,2.0,28.0,14,,No
+E1882,Divya Nair,,M,HR,HR Manager,Chennai,Masters,2021-09-21,,94015,5.0,22.0,26,1.0,No
+E1234,Pooja Mehta,54.0,Female,HR,HR Manager,Bengaluru,Bachelors,09/06/2022,,40904,3.0,56.0,14,3.0,No
+E1660,Amit Rao,28.0,Female,IT Support,IT Admin,Pune,Bachelors,19/09/2015,,58933,3.0,18.0,27,4.0,No
+E1319,Priya Patel,46.0,F, Marketing,Marketing Executive,Kolkata,Diploma,04-15-2014,,41771 INR,3.0,64.0,6,4.0,No
+E1967,Sneha Iyer,26.0,Male, HR,HR Executive,Chennai,Masters,05-19-2020,,30709,1.0,56.0,24,4.0,No
+E1016,Isha Verma,34.0,Female,IT Support,IT Admin,Pune,PhD,18-May-2012,,,3.0,34.0,29,5.0,No
+E1777,Neha Mehta,27.0,Female,IT Support,Support Engineer,Pune,PhD,2021-03-07,,,4.0,5.0,18,3.0,No
+E1473,Isha Rao,44.0,Female,Operations,Ops Associate,Chennai,Diploma,2016-05-02,,"68,445",4.0,45.0,28,2.0,No
+E1585,Anjali Khan,55.0,male,Operations,Ops Manager,Mumbai,PhD,02-28-2024,,73753,4.0,43.0,0,5.0,No
+E1297,Pooja Das,22.0,Male,HR,HR Executive,Pune,PhD,2013/09/05,,79349,3.0,74.0,6,3.0,No
+E1795,Rahul Singh,30.0,Female,HR,HR Executive,Chennai,Masters,12-19-2022,,Rs. 33249,,54.0,10,2.0,No
+E1277,Kavya Das,32.0,Female,Operations,Ops Associate,Pune,,2018-07-16,13/05/2021,61730,3.0,77.0,23,3.0,Yes
+E1377,Amit Verma,22.0,Female,Operations,Ops Associate,Kolkata,Bachelors,2022-09-07,,28549,4.0,17.0,22,4.0,No
+E1046,Karan Joshi,26.0,Female,sales,Sales Manager,Bengaluru,Bachelors,2015/06/10,,72878,2.0,23.0,15,5.0,No
+E1685,Rahul Das,23.0,Female,Engineering,Senior Engineer,Hyderabad,MBA,27-Jul-2012,,49551,5.0,37.0,9,4.0,No
+E1546,Sneha Bose,30.0,Female,IT Support,Support Engineer,Hyderabad,MBA,06-21-2013,,34811,4.0,7.0,10,1.0,No
+E1545,ROHAN BOSE,41.0,Male,Sales,Sales Manager,Delhi,Bachelors,2023-07-18,01-31-2024,61791,0.0,54.0,12,5.0,Yes
+E1528,Anjali Rao,45.0,Male, Finance,Finance Analyst,Bengaluru,Masters,2020/07/10,2025/03/11,58265 INR,,71.0,21,5.0,Yes
+E1452,Neha Verma,29.0,F,Marketing ,Marketing Executive,Kolkata,Masters,12/01/2024,,73189,1.0,14.0,12,2.0,No
+E1466,Divya Das,25.0,Male,Marketing,Marketing Executive,Kolkata,PhD,2014-02-03,2016-08-10,75693,3.0,61.0,2,5.0,Yes
+E1970,Nikhil Das,57.0,Male, HR,HR Manager,Mumbai,MBA,2023-02-27,,57255,1.0,22.0,28,3.0,No
+E1786,Priya Gupta,,Female,Sales,Sales Manager,Chennai,PhD,30-Aug-2019,,77261 INR,4.0,22.0,12,4.0,No
+E1506,Rohan Reddy,25.0,Female,Marketing,Marketing Executive,Kolkata,,2014-07-29,,49069,3.0,15.0,24,3.0,No
+E1159,Vikram Bose,23.0,F,Finance,Accountant,Kolkata,PhD,2019-01-18,,41696,3.0,63.0,9,,No
+E1808,Ritu Chopra,37.0,M,Engineering,Tech Lead,Pune,PhD,10-31-2013,,86727,,68.0,28,4.0,No
+E1360,Pooja Nair,31.0,MALE ,Finance,Finance Analyst,Bangalore,Masters,20/02/2015,,46438,3.0,10.0,27,2.0,No
+E1427,,,male,HR,HR Manager,Chennai,Masters,04-Dec-2017,,80506,2.0,53.0,22,4.0,No
+E1898,Pooja Singh,41.0,Female,Operations,Ops Associate,Pune,Masters,2012-01-02,,56459,3.0,40.0,14,3.0,No
+E1018,Amit Verma,25.0,female,IT Support,IT Admin,Delhi,PhD,02-26-2020,,"₹63,170",4.0,44.0,12,3.0,No
+E1335,,25.0,Male,Operations,Ops Manager,Delhi,Masters,19/03/2021,,36370,4.0,65.0,8,2.0,No
+E1179,Divya Verma,28.0,Male,Engineering ,Software Engineer,Chennai,PhD,30-Aug-2019,,45078,3.0,21.0,3,2.0,No
+E1980,Pooja Nair,45.0,Female,Finance,Finance Analyst,Delhi,Diploma,2022-08-27,17-Jun-2024,42662,2.0,61.0,16,3.0,Yes
+E1163,Aarav Sharma,40.0,F,Operations,Ops Associate,Delhi,Diploma,21-May-2015,,28730,3.0,44.0,23,3.0,No
+E1626,Divya Nair,28.0,Female,Marketing,Marketing Executive,Pune,Masters,2013-12-29,,75597,3.0,7.0,14,3.0,No
+E1096,Ritu Rao,,Male,Operations,Ops Manager,,PhD,07-16-2013,,87071,4.0,40.0,2,5.0,No
+E1097,Rohan Reddy,27.0,Male,Finance,Finance Analyst,Chennai,Masters,2017/07/12,,30389,2.0,1.0,8,1.0,No
+E1843,Aarav Patel,59.0,Female, Sales,Sales Manager,Delhi,Bachelors,2012-06-25,2015/10/02,38891,5.0,33.0,7,3.0,Yes
+E1731,Sanjay Mehta,26.0,Female,IT Support ,Support Engineer,Pune,Diploma,26-Nov-2016,,50105,4.0,42.0,1,5.0,No
+E1195,Sanjay Mehta,50.0,Male,Sales,Sales Manager,Kolkata,MBA,28-Oct-2017,,61679,3.0,38.0,6,5.0,No
+E1661,Rohan Gupta,38.0,Male,Finance,Accountant,Kolkata,MBA,2021/06/03,29/12/2023,44314,4.0,54.0,27,4.0,Yes
+E1166,Aarav Patel,54.0,Male,IT Support,IT Admin,Kolkata,Masters,04/02/2018,2020/10/01,61165,1.0,56.0,9,1.0,Yes
+E1224,Rohan Sharma,,Female,Marketing,Marketing Executive,Kolkata,Masters,19-Jan-2021,02-27-2025,67054,4.0,32.0,17,3.0,Yes
+E1936,Priya Singh,38.0,Male,SALES,Sales Manager,Bengaluru,MBA,20-Aug-2019,,69548,4.0,74.0,22,2.0,No
+E1383,Meera Mehta,53.0,Female,Engineering,Tech Lead,Hyderabad,Diploma,2023/05/11,,72125,3.0,26.0,3,1.0,No
+E1738,Suresh Gupta,54.0,Male,IT Support,Support Engineer,Chennai,MBA,25-Dec-2019,,78202,3.0,5.0,14,5.0,No
+E1193,Pooja Verma,35.0,Female,Operations ,Ops Associate,Bengaluru,Masters,01-Mar-2016,,65571,2.0,26.0,4,2.0,No
+E1094,Meera Iyer,30.0,F, IT Support,IT Admin,Bengaluru,MBA,19-Jun-2022,,74988,5.0,4.0,3,4.0,No
+E1109,Isha Sharma,37.0,Male,Finance,Accountant,Chennai,Masters,2014/06/05,,"60,126",,76.0,15,,No
+E1977,Sneha Patel,38.0,Female,Sales,Sales Manager,Hyderabad,Masters,2021/09/12,,59030,3.0,63.0,12,5.0,No
+E1729,Karan Mehta,47.0,Male,Marketing,Marketing Executive,Pune,Diploma,23/02/2014,,86090,3.0,22.0,17,5.0,No
+E1883,Aarav Khan,36.0,Male,Sales,Sales Manager,Hyderabad,Bachelors,23-Jun-2021,2023-10-11,74886,2.0,51.0,2,1.0,Yes
+E1732,Amit Mehta,,F,Finance,Finance Analyst,Hyderabad,PhD,15-Jul-2022,,58781,3.0,13.0,18,1.0,No
+E1278,Suresh Das,25.0,Male,Engineering,Tech Lead,Mumbai,Diploma,10-16-2017,,71410,2.0,78.0,3,4.0,No
+E1748,Karan Singh,48.0,FEMALE,Finance,Accountant,Kolkata,,2020-05-13,,54896,4.0,60.0,1,4.0,No
+E1283,Amit Mehta,27.0,Female,Finance,Finance Analyst,Pune,,2015/10/07,,79986,3.0,69.0,6,4.0,No
+E1959,Divya Sharma,32.0,F,Engineering,Senior Engineer,Pune,Bachelors,2015-07-18,,49158,4.0,19.0,6,,No
+E1797,Pooja Gupta,32.0,Female,IT Support,IT Admin,Pune,Diploma,08-Feb-2021,,44006,4.0,62.0,26,2.0,No
+E1955,Aarav Verma,40.0,FEMALE,OPERATIONS,Ops Manager,Mumbai,Diploma,13-Mar-2021,,51132,3.0,1.0,27,3.0,No
+E1645,Ritu Rao,43.0,Female,IT SUPPORT,Support Engineer,Bengaluru,Diploma,2013-12-16,,"80,424",3.0,15.0,19,2.0,No
+E1592,Arjun Iyer,53.0,Male,HR,HR Executive,Chennai,MBA,02-15-2021,,62375,3.0,62.0,15,5.0,No
+E1346,Suresh Nair,29.0,Female,IT Support,Support Engineer,Mumbai,MBA,08-26-2015,,"₹28,658",,13.0,18,5.0,No
+E1940,Pooja Nair,22.0,Female,marketing,Marketing Executive,Kolkata,Diploma,03-Nov-2017,,71991,,67.0,28,1.0,No
+E1140,Pooja Singh,,F,Engineering,Senior Engineer,Delhi,Masters,08-30-2022,,74276,1.0,59.0,27,2.0,No
+E1290,MEERA VERMA,37.0,Male,Finance,Accountant,Pune,Masters,23-Dec-2013,,18000,3.0,61.0,7,,No
+E1329,Karan Gupta,34.0,Male,Sales,Sales Manager,Kolkata,MBA,07-Mar-2021,,82500,4.0,10.0,3,4.0,No
+E1667,Ritu Sharma,24.0,Female,Marketing,Brand Manager,Pune,MBA,08-23-2018,02-Sep-2022,,3.0,69.0,0,4.0,Yes
+E1841,Ritu Iyer,27.0,M,Finance,Finance Analyst,Delhi,Masters,2012-01-09,,50142,3.0,76.0,10,4.0,No
+E1724,Suresh Joshi,42.0,Female,Sales ,Sales Manager,Pune,Diploma,2016/02/11,2019/02/07,38156,3.0,70.0,5,2.0,Yes
+E1077,Sanjay Chopra,,Female,Engineering,Tech Lead,Chennai,Diploma,11-22-2020,,46577,4.0,13.0,5,1.0,No
+E1651,,46.0,Male, Finance,Accountant,Chennai,PhD,2022-02-27,,45077,,60.0,2,4.0,No
+E1559,Rahul Sharma,39.0,Male,Engg,Tech Lead,Chennai,PhD,2021-04-02,,71104,4.0,66.0,7,4.0,No
+E1421,Suresh Gupta,29.0,Female,Finance,Accountant,Kolkata,PhD,26-Dec-2021,,80490,3.0,56.0,18,4.0,No
+E1927,Pooja Nair,55.0,Female,Operations,Ops Associate,Delhi,PhD,10/08/2014,,66732,4.0,3.0,26,2.0,No
+E1055,Karan Gupta,25.0,Female,sales,Sales Manager,Kolkata,Bachelors,28/07/2015,12-22-2017,82477,4.0,29.0,28,5.0,Yes
+E1628,Sneha Joshi,26.0,Male,Sales,Sales Manager,Kolkata,MBA,21/05/2014,,96843,4.0,51.0,18,3.0,No
+E1328,Aarav Iyer,40.0,Male,Engineering,Tech Lead,Mumbai,PhD,19/07/2016,,34272,3.0,42.0,6,3.0,No
+E1164,Ritu Iyer,31.0,Male,Sales,Sales Executive,Bengaluru,Masters,13-May-2022,18-May-2025,82560,3.0,,14,5.0,Yes
+E1709,Ritu Mehta,50.0,male, Operations,Ops Manager,Hyderabad,MBA,21/01/2024,,36388,2.0,75.0,28,2.0,No
+E1948,Arjun Reddy,32.0,Male,Operations,Ops Manager,Chennai,PhD,11-Jun-2012,,83159,3.0,6.0,4,5.0,No
+E1249,Rohan Mehta,53.0,Female,Operations,Ops Manager,Kolkata,Masters,05-23-2020,,44108,,31.0,9,2.0,No
+E1094,MEERA IYER,30.0,F, IT Support,IT Admin,Bengaluru,MBA,19-Jun-2022,,74988,5.0,4.0,3,4.0,No
+E1950,Amit Verma,22.0,Female,IT Support,Support Engineer,Mumbai,PhD,15-Oct-2014,,55210,3.0,23.0,6,2.0,No
+E1003,Isha Sharma,40.0, Male,Sales,Sales Manager,Delhi,PhD,2017-07-19,,75555,4.0,29.0,12,5.0,No
+E1541,Sneha Joshi,52.0,Female,Engineering,Tech Lead,Pune,Masters,11-15-2021,,40337,,15.0,1,5.0,No
+E1156,Isha Iyer,31.0,Male,Marketing,Brand Manager,Chennai,MBA,13-Feb-2023,,50417,3.0,63.0,9,1.0,No
+E1188,Meera Mehta,41.0,FEMALE,operations,Ops Associate,Delhi,PhD,2021/01/03,,91228,,62.0,23,5.0,No
+E1522,Ritu Patel,44.0,FEMALE,IT Support,Support Engineer,Hyderabad,Masters,2018/11/03,,72432,4.0,47.0,14,5.0,No
+E1838,Nikhil Gupta,21.0,Male,Marketing,Brand Manager,,MBA,07/12/2022,17/09/2026,41273,3.0,27.0,8,3.0,Yes
+E1407,Kavya Iyer,47.0,Male,Finance,Finance Analyst,Delhi,MBA,06/07/2018,,73475,,66.0,7,5.0,No
+E1813,,54.0,female,Operations,Ops Associate,Kolkata,Bachelors,01-30-2015,,68048 INR,3.0,70.0,25,1.0,No
+E1666,Vikram Rao,23.0, Male,IT Support,Support Engineer,Mumbai,PhD,2021-01-05,,53317,5.0,35.0,2,5.0,No
+E1453,Neha Patel,48.0,male,hr,HR Manager,Bengaluru,Bachelors,2018/12/08,2020-03-24,"₹79,931",4.0,54.0,11,2.0,Yes
+E1610,Divya Patel,52.0,Male,finance,Accountant,Bengaluru,Diploma,2021-01-02,,50602,,14.0,6,5.0,No
+E1752,Aarav Singh,,Male,Engineering,Tech Lead,Pune,Masters,03/04/2021,,29014,3.0,63.0,14,2.0,No
+E1615,Ritu Verma,29.0,male,IT SUPPORT,Support Engineer,Kolkata,MBA,05-Aug-2013,,"76,514",3.0,16.0,24,4.0,No
+E1185,Isha Verma,,Male,IT Support,Support Engineer,Delhi,Diploma,2020/02/06,,,2.0,28.0,28,2.0,No
+E1951,Kavya Patel,25.0,F,Operations,Ops Associate,Delhi,Masters,10-23-2017,,75957 INR,3.0,67.0,15,1.0,No
+E1058,Nikhil Verma,53.0,Female,Finance,Accountant,Bangalore,Bachelors,15-May-2014,,40262,2.0,73.0,27,3.0,No
+E1216,Meera Bose,23.0,MALE ,Sales,Sales Manager,Chennai,Diploma,03/09/2019,,68160,3.0,60.0,6,5.0,No
+E1849,Rahul Nair,36.0,Male,it support,Support Engineer,Delhi,PhD,29-Jun-2015,,55785,3.0,32.0,15,5.0,No
+E1149,Priya Reddy,42.0,Female,Operations,Ops Associate,Pune,MBA,04-27-2016,08-15-2017,"42,619",4.0,1.0,26,2.0,Yes
+E1678,Meera Reddy,23.0,Female,Marketing,Marketing Executive,Hyderabad,Bachelors,2017/08/05,,Rs. 41315,3.0,15.0,7,1.0,No
+E1113,Karan Gupta,34.0,Male,Operations,Ops Associate,Chennai,Masters,18-Dec-2018,,53826,3.0,5.0,22,5.0,No
+E1257,Rahul Patel,45.0,female,Operations,Ops Associate,Pune,Masters,09-13-2014,,60290,2.0,16.0,22,1.0,No
+E1571,Vikram Verma,59.0,Female,Sales,Sales Manager,Pune,PhD,21/12/2014,,89468,4.0,6.0,16,4.0,No
+E1822,Priya Verma,34.0,Female,Finance,Accountant,Mumbai,PhD,2023/06/01,,45179,3.0,54.0,9,1.0,No
+E1101,Nikhil Das,45.0,F,Engineering,Software Engineer,Kolkata,Masters,19/02/2015,,66573,2.0,,28,3.0,No
+E1487,Pooja Verma,53.0,Female,Sales ,Sales Executive,Bengaluru,,2017-10-04,07-23-2019,"₹40,017",3.0,4.0,19,2.0,Yes
+E1931,,44.0,Male,Engineering,Tech Lead,Chennai,MBA,23-May-2021,,43137,3.0,16.0,13,1.0,No
+E1092,Rahul Singh,21.0,Male,IT Support,Support Engineer,Bengaluru,PhD,2014-06-10,,70423,1.0,72.0,0,1.0,No
+E1627,Rohan Mehta,36.0,Female,Finance,Accountant,Delhi,Masters,2016-01-29,25/06/2017,73519,,1.0,21,1.0,Yes
+E1583,Arjun Chopra,51.0,Male,Sales,Sales Manager,Kolkata,Diploma,07-Jul-2015,,89324,4.0,59.0,5,2.0,No
+E1504,Amit Reddy,53.0,female,Operations,Ops Associate,Delhi,PhD,31/05/2021,,50890,1.0,39.0,28,1.0,No
+E1629,Meera Nair,24.0,Male,operations,Ops Associate,Chennai,PhD,2024-02-27,,79613,3.0,69.0,18,3.0,No
+E1450,Amit Patel,58.0,Male,HR,HR Executive,Bangalore,PhD,28/02/2024,,Rs. 62598,3.0,58.0,25,1.0,No
+E1494,Anjali Iyer,50.0,MALE ,Sales,Sales Executive,Mumbai,PhD,01/07/2017,,44119,4.0,3.0,1,1.0,No
+E1634,Suresh Chopra,22.0,Male,Marketing,Brand Manager,Delhi,,2022/07/11,,43562,5.0,44.0,0,5.0,No
+E1787,Sneha Bose,42.0,Male,ENGINEERING,Software Engineer,Mumbai,Diploma,15-Mar-2016,,,4.0,73.0,19,1.0,No
+E1979,Divya Khan,59.0,Female,Marketing,Marketing Executive,Mumbai,MBA,2022-08-02,,88566,3.0,9.0,-3,3.0,No
+E1161,Sneha Joshi,29.0,Female, Sales,Sales Manager,Mumbai,PhD,14-Jul-2017,,71170,3.0,18.0,12,1.0,No
+E1812,Meera Bose,54.0,Male,Marketing,Marketing Executive,Bangalore,PhD,04-30-2014,18/09/2014,55342,2.0,8.0,21,2.0,Yes
+E1502,Rahul Bose,45.0,Female,HR,HR Executive,Bengaluru,MBA,15-May-2019,,18000,,71.0,11,2.0,No
+E1180,Divya Chopra,46.0,Female,Sales,Sales Executive,Kolkata,MBA,03-25-2016,,24265,1.0,4.0,17,1.0,No
+E1198,Isha Patel,30.0, Male,Engineering,Software Engineer,Kolkata,PhD,2013-05-13,,55580,4.0,20.0,9,5.0,No
+E1106,Suresh Joshi,43.0,Male,Finance,Accountant,Delhi,Diploma,11-Sep-2023,,37652,1.0,23.0,12,3.0,No
+E1414,Anjali Nair,21.0,FEMALE,HR,HR Executive,Chennai,Masters,07-Apr-2012,,67867,,67.0,6,,No
+E1533,Neha Khan,45.0,Female, Operations,Ops Manager,Delhi,Bachelors,06/02/2020,,65623,4.0,57.0,23,4.0,No
+E1482,Sanjay Patel,57.0,male,HR ,HR Executive,Bengaluru,Diploma,15/03/2019,,45232,3.0,26.0,10,4.0,No
+E1238,Anjali Mehta,32.0,F,hr,HR Manager,Mumbai,,10-23-2019,,62366,3.0,29.0,12,2.0,No
+E1815,Nikhil Verma,39.0,Male,Finance,Finance Analyst,Mumbai,Diploma,27/03/2016,,69757,5.0,20.0,7,1.0,No
+E1725,Priya Singh,53.0,Male,Operations,Ops Associate,Mumbai,Masters,19-Feb-2021,,67902,2.0,55.0,15,3.0,No
+E1184,Arjun Singh,,Male,Sales,Sales Manager,Bengaluru,MBA,10-22-2021,,49920,2.0,41.0,23,5.0,No
+E1183,Sanjay Verma,59.0,Male,IT Support,Support Engineer,Mumbai,Diploma,2021-05-05,2010-01-01,53617,3.0,75.0,0,1.0,Yes
+E1890,Rohan Rao,39.0, Male,IT Support,IT Admin,Bengaluru,,2018-11-23,,67232,2.0,24.0,28,4.0,No
+E1356,Arjun Mehta,59.0,FEMALE,HR,HR Executive,,Bachelors,27-Aug-2013,,69050,3.0,19.0,27,1.0,No
+E1085,Vikram Nair,21.0, Male,Marketing,Marketing Executive,Hyderabad,MBA,12-Jan-2020,2025-06-08,76836,2.0,57.0,8,5.0,Yes
+E1572,Neha Reddy,41.0,Female,Finance,Finance Analyst,Bengaluru,PhD,11/08/2020,,43683,3.0,49.0,6,2.0,No
+E1059,Nikhil Bose,27.0,Male,OPERATIONS,Ops Manager,,Bachelors,01-14-2014,,57323,2.0,22.0,16,1.0,No
+E1459,Rahul Gupta,25.0,Male,Finance,Finance Analyst,,Diploma,06-28-2018,2019-08-03,53819,2.0,41.0,13,4.0,Yes
+E1157,Vikram Sharma,46.0,Male,Operations,Ops Manager,Hyderabad,Bachelors,2017-04-06,,Rs. 51504,3.0,,12,1.0,No
+E1643,Kavya Singh,150.0,MALE , Operations,Ops Associate,Hyderabad,Diploma,05-22-2020,,46736,5.0,72.0,3,4.0,No
+E1964,Ritu Das,47.0,Male,IT Support,IT Admin,Hyderabad,Bachelors,2022-10-25,,19227,3.0,72.0,20,2.0,No
+E1611,Amit Nair,48.0,female,HR,HR Manager,Pune,MBA,24/07/2014,,67829,1.0,38.0,16,3.0,No
+E1839,Aarav Khan,31.0,Female,marketing,Marketing Executive,Kolkata,MBA,01-23-2012,,,3.0,11.0,11,5.0,No
+E1199,Suresh Nair,56.0,Female,Finance,Finance Analyst,Delhi,PhD,09/07/2021,,,8.0,28.0,28,3.0,No
+E1683,Vikram Chopra,48.0,Male,Finance,Finance Analyst,Hyderabad,,10-30-2012,,85352,2.0,26.0,0,1.0,No
+E1983,Sneha Patel,44.0,Female,Operations,Ops Manager,Chennai,Diploma,28/11/2015,,30117,3.0,52.0,3,1.0,No
+E1061,Sanjay Khan,52.0,Female,Operations,Ops Associate,Delhi,PhD,2020-05-21,,67035,,31.0,22,5.0,No
+E1176,Meera Verma,26.0,Male,engineering,Software Engineer,Mumbai,PhD,25/07/2021,,"38,130",2.0,63.0,15,1.0,No
+E1620,Neha Chopra,33.0,Male,Marketing,Marketing Executive,Hyderabad,Masters,2022-01-15,2010-01-01,57829,5.0,37.0,19,5.0,Yes
+E1310,Rohan Sharma,54.0,Female,Operations,Ops Manager,Chennai,Bachelors,2017-08-15,,24958,3.0,30.0,3,1.0,No
+E1393,Divya Mehta,42.0,Male,Engineering,Tech Lead,Hyderabad,Diploma,2020-04-24,,38856,3.0,54.0,1,3.0,No
+E1694,Arjun Reddy,43.0,Female,Sales,Sales Manager,Bengaluru,Masters,02-27-2013,,71132,4.0,12.0,9,5.0,No
+E1837,Pooja Bose,47.0,Female ,Engineering,Tech Lead,Bangalore,Bachelors,2017-05-22,,51210,3.0,56.0,24,1.0,No
+E1372,Aarav Verma,24.0,female,IT Support,Support Engineer,Pune,,2022-10-14,,46026,,22.0,18,5.0,No
+E1246,Ritu Verma,46.0,Female,Marketing,Brand Manager,Chennai,PhD,2021-10-24,,46878,5.0,2.0,15,1.0,No
+E1204,Priya Nair,29.0,Male, Marketing,Brand Manager,Chennai,Bachelors,07/07/2021,12-26-2021,47555,2.0,18.0,26,4.0,Yes
+E1934,Priya Patel,28.0,Female,Engineering,Senior Engineer,Hyderabad,Masters,26-Oct-2018,,53129,4.0,27.0,0,3.0,No
+E1301,Sneha Nair,22.0,Female,Operations,Ops Associate,Hyderabad,Diploma,27/06/2016,,49465,5.0,38.0,28,4.0,No
+E1492,Meera Das,24.0,Male,FINANCE,Finance Analyst,Bengaluru,Bachelors,2012-03-25,,,2.0,56.0,22,1.0,No
+E1578,Anjali Reddy,36.0,Female ,Sales,Sales Executive,Kolkata,Bachelors,03-30-2023,,0,3.0,45.0,24,2.0,No
+E1965,Aarav Nair,40.0,Female,HR ,HR Manager,Chennai,MBA,02/02/2018,,48793 INR,1.0,10.0,25,3.0,No
+E1481,Priya Reddy,31.0, Male,HR,HR Manager,Bengaluru,Bachelors,01-Oct-2022,,72099,2.0,38.0,26,1.0,No
+E1773,Aarav Bose,44.0,Female,HR,HR Manager,Delhi,Masters,2020/10/04,,50021,2.0,40.0,8,5.0,No
+E1825,Arjun Nair,33.0,Male,HR,HR Executive,Delhi,Diploma,2012/12/11,,75382 INR,1.0,4.0,4,3.0,No
+E1226,Priya Iyer,39.0,Female,Sales,Sales Manager,Mumbai,Bachelors,2017/01/10,,60059,2.0,35.0,9,4.0,No
+E1759,Nikhil Reddy,48.0,F,HR,HR Manager,Hyderabad,Masters,2014/11/05,,61310,3.0,33.0,25,5.0,No
+E1336,Anjali Bose,35.0,MALE ,Operations ,Ops Associate,Kolkata,Bachelors,2016-03-08,,"₹66,605",3.0,27.0,11,4.0,No
+E1700,Karan Chopra,59.0,Male,IT Support,Support Engineer,Delhi,MBA,2021-12-14,,68369,4.0,54.0,10,3.0,No
+E1986,Suresh Das,59.0,female,Engineering,Tech Lead,Hyderabad,MBA,07/09/2020,,59256,4.0,36.0,8,2.0,No
+E1540,Meera Khan,29.0,Male,HR,HR Executive,Chennai,Bachelors,2013-04-20,,39633,3.0,27.0,25,4.0,No
+E1673,Isha Singh,29.0,Female,Sales,Sales Executive,,PhD,29-Sep-2023,,43181,4.0,15.0,8,4.0,No
+E1753,Rahul Mehta,58.0,Female,Sales,Sales Executive,Chennai,Bachelors,2021/10/12,,44086,3.0,63.0,16,3.0,No
+E1415,Arjun Chopra,38.0,M,Finance,Accountant,Mumbai,Masters,04-24-2020,,88250 INR,4.0,50.0,26,1.0,No
+E1586,Vikram Patel,57.0,Female,ENGINEERING,Software Engineer,Bangalore,PhD,04/11/2016,,48296,3.0,69.0,0,2.0,No
+E1622,Neha Verma,33.0,Female,Sales,Sales Manager,Delhi,Bachelors,08-24-2014,,47128,3.0,66.0,3,5.0,No
+E1636,Nikhil Joshi,43.0,Female, HR,HR Executive,Pune,Bachelors,2017-01-26,,121190,4.0,41.0,17,3.0,No
+E1981,Kavya Iyer,51.0,male,Finance,Finance Analyst,Chennai,MBA,10-23-2023,,87163,4.0,,16,1.0,No
+E1209,Divya Reddy,38.0,Female,Operations,Ops Associate,Pune,Bachelors,23/06/2015,2018-04-15,68275,3.0,42.0,10,1.0,Yes
+E1947,Arjun Chopra,36.0,Male,Engineering,Software Engineer,Chennai,PhD,15/06/2013,,46577,2.0,38.0,21,3.0,No
+E1147,Priya Bose,59.0,Female,Engg,Senior Engineer,Kolkata,Masters,30-Jan-2019,2020-04-20,34584,3.0,4.0,11,3.0,Yes
+E1448,Kavya Verma,39.0,Female,Finance,Accountant,Hyderabad,MBA,02-Aug-2015,,59796,5.0,78.0,7,4.0,No
+E1420,Nikhil Bose,38.0,Male,operations,Ops Manager,Bengaluru,Masters,2016-01-04,,65334,4.0,50.0,23,3.0,No
+E1090,Meera Verma,59.0,Female,HR,HR Manager,Chennai,PhD,14/03/2020,,46752,4.0,49.0,2,4.0,No
+E1083,Ritu Sharma,57.0,Female,Finance,Accountant,Chennai,Bachelors,27-Oct-2013,08/07/2014,38829,3.0,10.0,21,1.0,Yes
+E1385,Vikram Singh,41.0,MALE ,Marketing,Marketing Executive,Bangalore,Bachelors,19-Aug-2013,,49414,4.0,66.0,1,4.0,No
+E1460,Ritu Rao,21.0,male,Sales,Sales Manager,Kolkata,MBA,04-13-2016,,70613,3.0,,1,5.0,No
+E1419,Neha Nair,49.0,Female,IT Support,Support Engineer,Delhi,PhD,06-Oct-2014,,88442,4.0,,10,1.0,No
+E1474,Pooja Khan,21.0,F,IT Support,Support Engineer,Delhi,Bachelors,2020-03-31,25/07/2025,66481,,62.0,4,1.0,Yes
+E1050,Priya Reddy,58.0,Female,Sales,Sales Executive,Bengaluru,Masters,2015-07-13,,Rs. 55522,3.0,73.0,4,4.0,No
+E1279,Isha Rao,43.0,female,Finance,Accountant,Kolkata,,02/09/2022,29-Jan-2023,93671,3.0,35.0,12,5.0,Yes
+E1433,Sneha Iyer,26.0,Male,Marketing,Marketing Executive,Kolkata,Bachelors,2018/09/06,,23942,4.0,68.0,10,2.0,No
